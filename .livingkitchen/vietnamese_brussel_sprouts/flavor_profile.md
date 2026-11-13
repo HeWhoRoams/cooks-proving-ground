@@ -1,0 +1,32 @@
+---
+name: flavor_profile
+version: 1
+timestamp: T0
+source_files:
+  - recipes/vietnamese_brussel_sprouts/original.md
+---
+
+# Flavor Profile — Crispy Vietnamese Brussels Sprouts
+
+version: 1
+timestamp: T0
+truth_source: true
+
+## Overview
+- Cuisine Focus: Coastal American & Test Kitchen Technique
+- Occasion: Dinner Party or High-Protein Main
+- Servings: 5
+
+## Flavor Axes (0–10)
+| Axis   | Score | Anchor Ingredient/Technique |
+|--------|-------|-----------------------------|
+| Sweet  |     5 | Standardized culinary balance |
+| Tang   |     8 | Standardized culinary balance |
+| Bitter |     3 | Standardized culinary balance |
+| Savory |     9 | Standardized culinary balance |
+| Umami  |     9 | Standardized culinary balance |
+| Heat   |     6 | Standardized culinary balance |
+
+## Vector Summary
+- `[sweet, sour, bitter, salty, umami, heat] = [5,8,3,9,9,6]`
+
