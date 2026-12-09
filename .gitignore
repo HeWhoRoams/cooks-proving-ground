@@ -1,3 +1,19 @@
+.livingkitchen/optimized_short_rib_multi_chile_chili/legacy/
+.livingkitchen/*.json
+
+# Python
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Node / UI
+node_modules/
+web/ui/dist/
+.npm
+
+# AutoMise Runtime Vault & Local Config
+.automise/
+.env

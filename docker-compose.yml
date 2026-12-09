@@ -1,0 +1,10 @@
+services:
+  livingkitchen:
+    build: .
+    container_name: livingkitchen
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./recipes:/app/recipes:ro
+      - ./.livingkitchen:/app/.livingkitchen:ro
+    restart: unless-stopped
