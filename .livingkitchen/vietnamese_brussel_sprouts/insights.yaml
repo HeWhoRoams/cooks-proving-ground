@@ -1,0 +1,61 @@
+version: 1
+recipe_slug: vietnamese_brussel_sprouts
+
+# IDs are stable handles for UI/API links; ingredient wording may evolve.
+ingredients:
+  - id: vegetable.brussels_sprouts
+    ingredient: Brussels Sprouts
+    purpose: "The main vegetable provides a tender center and leaves that can become shatteringly crisp."
+    substitutions:
+      - ingredient: cauliflower florets
+        reason: "Keeps the cruciferous character while providing broad surfaces for browning."
+        tradeoffs: "Less layered leaf crunch and a slightly denser bite."
+
+  - id: sauce.fish_sauce
+    ingredient: Fish Sauce
+    purpose: "Primary salty, fermented umami backbone for the coconut-lime sauce."
+    substitutions:
+      - ingredient: soy sauce
+        reason: "Adds accessible salt and glutamate-driven savoriness."
+        tradeoffs: "Darker color and less marine fermentation depth."
+
+  - id: sauce.lime_juice
+    ingredient: Fresh Lime Juice
+    purpose: "Supplies the bright acidity that cuts the frying fat and coconut richness."
+    substitutions:
+      - ingredient: rice vinegar
+        reason: "Provides clean acidity when fresh citrus is unavailable."
+        tradeoffs: "Less floral citrus aroma and a flatter finish."
+
+  - id: sauce.coconut_milk
+    ingredient: Coconut Milk
+    purpose: "Rounds the salty-tangy sauce with body, gentle sweetness, and a creamy coating."
+    substitutions:
+      - ingredient: coconut cream
+        reason: "Concentrates the same coconut flavor with more viscosity."
+        tradeoffs: "Use less or loosen with water; the sauce can become heavy."
+
+  - id: garnish.roasted_peanuts
+    ingredient: Roasted Peanuts
+    purpose: "Adds toasted aroma and a distinct crunchy counterpoint to the soft sauce."
+    substitutions:
+      - ingredient: roasted cashews
+        reason: "Provides a similarly rich, crunchy garnish."
+        tradeoffs: "Milder peanut-like aroma and a softer, more buttery crunch."
+
+steps:
+  - id: fry.sprouts
+    step_number: 5
+    purpose: "Drive off moisture and brown the sprout leaves so they remain crisp after saucing."
+    alternatives:
+      - method: roast
+        reason: "Roast cut-side-down on a preheated sheet pan for a lower-oil approach."
+        tradeoffs: "Less all-around shattering crispness, with more concentrated cut-side browning."
+
+  - id: sauce.toss
+    step_number: 8
+    purpose: "Coat the hot porous sprouts while their surface is still receptive to the coconut-lime sauce."
+    alternatives:
+      - method: drizzle and fold gently
+        reason: "Add sauce in stages and fold with a spatula to protect delicate crisp leaves."
+        tradeoffs: "More even control but a lighter coating and less sauce absorption."

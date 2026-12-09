@@ -20,13 +20,18 @@ truth_source: true
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     2 | Standardized culinary balance |
-| Tang   |     6 | Standardized culinary balance |
-| Bitter |     1 | Standardized culinary balance |
-| Savory |     9 | Standardized culinary balance |
-| Umami  |     8 | Standardized culinary balance |
-| Heat   |     1 | Standardized culinary balance |
+| Sweet  |     2 | Driven by sweet caramelized alliums and natural dairy lactose. |
+| Tang   |     6 | Driven by bright white vinegar bath, cultured crema & sour cream, and cultured dairy lactic tang. |
+| Bitter |     1 | Subtle note from earthy root brassica compounds. |
+| Savory |     9 | Driven by rendered smoked bacon & cured pork, aged salted cheeses, and rich simmered stock & pan jus. |
+| Umami  |     8 | Driven by aged cheese caseins & free glutamates, cured & seared pork proteins, and simmered poultry broth & collagen. |
+| Heat   |     1 | Subtle note from pungent allium warmth. |
+
+## Texture Goals
+- Primary Texture: Bubbling, golden-broiled sharp cheddar crust over tender diced vegetables in a rich sour cream sauce
+
+## Aroma Cues
+- Aromatic Backbone: Caramelized alliums, browned butter & roasted pan fond, sharp vinegar lift.
 
 ## Vector Summary
 - `[sweet, sour, bitter, salty, umami, heat] = [2,6,1,9,8,1]`
-
