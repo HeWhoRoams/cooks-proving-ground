@@ -233,9 +233,11 @@ export default function HomePage({ dishes, onSelectDish }) {
                 >
                   <div className="space-y-3">
                     <div className="flex items-center justify-between text-xs">
-                      <span className="font-mono font-bold tracking-wider uppercase text-eats-red text-[11px]">
-                        {dish.kicker}
-                      </span>
+                      {dish.kicker && (
+                        <span className="font-mono font-bold tracking-wider uppercase text-eats-red text-[11px]">
+                          {dish.kicker}
+                        </span>
+                      )}
                       <span className="font-mono text-eats-muted text-[10px]">
                         {dish.category}
                       </span>

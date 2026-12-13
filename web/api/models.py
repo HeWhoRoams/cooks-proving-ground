@@ -87,7 +87,7 @@ class DishSummary(BaseModel):
     title: str
     description: str = ""
     category: str = "Test Kitchen Mains"
-    kicker: str = "Tested & Developed"
+    kicker: str = ""
     default_servings: int = 8
     active_time: str = ""
     total_time: str = ""

@@ -510,7 +510,7 @@ def list_dishes(recipes_dir: str = "recipes", livingkitchen_dir: str = ".livingk
             title = slug.replace("_", " ").title()
             baseline_path = os.path.join(entry.path, "baseline.md")
             category = "Test Kitchen Mains"
-            kicker = "Tested & Developed"
+            kicker = ""
             active_time = "30 mins"
             total_time = "1 hr"
             calories = None
