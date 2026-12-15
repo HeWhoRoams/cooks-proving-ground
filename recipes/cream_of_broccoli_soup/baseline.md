@@ -11,12 +11,12 @@ source_files:
 # Cream of Broccoli Soup
 
 ## Dish Overview
-A modern deconstruction of cream of broccoli soup built to preserve vibrant chlorophyll green and fresh broccoli sweetness rather than sulfurous heaviness, using a bright floret-blanch base, bloomed gelatin, and finished with toasted almond dust.
+A bright cream of broccoli soup cooked briefly so it stays green and sweet instead of turning muddy and sulfurous, thickened with bloomed gelatin and topped with coarse toasted almonds.
 
 ## Why This Recipe Works
-- Sweating onions without browning prevents caramelization notes from overwhelming delicate broccoli sweetness.
-- Straining through a fine-mesh sieve removes tough plant cell walls, producing a luxurious restaurant velouté texture.
-- Gelatin replaces missing meat collagen, providing lip-coating luxury without requiring flour or cornstarch.
+- Sweating the onions gently without browning keeps them from overshadowing the sweet broccoli flavor.
+- Straining the purée through a fine-mesh sieve removes fibrous bits for a smooth texture.
+- Bloomed gelatin gives store-bought stock body without needing flour or cornstarch.
 
 ## Ingredient Table
 ### For the Aromatic Stock Base

@@ -11,13 +11,13 @@ source_files:
 # Layered Chicken Tortilla Soup
 
 ## Dish Overview
-A methodical layered approach to chicken tortilla soup built in three distinct strata: an aromatic broth steeped with toasted corn tortillas and dried ancho chile, blistered chicken and sweet corn solids, and a rich, bottom-anchored chili-masa foundation that naturally stratifies in the bowl. Serves 4 generous bowls.
+A layered chicken tortilla soup built in three parts: broth steeped with toasted corn tortillas and dried ancho chile, seared chicken and sweet corn, and a thick chili-masa base at the bottom of the bowl. Serves 4 generous bowls.
 
 ## Why This Recipe Works
-- Steeping a charred corn tortilla and dried ancho chile directly in simmering broth infuses deep roasted masa essence and dried-fruit undertones without creating a cloudy starch slurry.
-- Blooming unflavored gelatin into store-bought low-sodium chicken stock replaces missing collagen, yielding a rich, lip-coating mouthfeel and luscious body.
-- Sautéing tomato paste and ground cumin in hot neutral oil blooms oil-soluble flavor compounds and eliminates raw spice astringency.
-- Plating with the chili-masa foundation at the bowl bottom allows the soup to stratify naturally, creating an evolving eating experience from clean broth to rich chili finish.
+- Steeping a toasted corn tortilla and dried ancho chile in simmering broth adds roasted corn and mild chile flavor without turning the broth cloudy.
+- Blooming unflavored gelatin into store-bought chicken stock adds body and mouthfeel closer to homemade stock.
+- Cooking tomato paste and ground cumin in hot oil removes raw spice harshness and deepens their flavor.
+- Spooning the chili-masa paste into the bottom of the bowl first keeps the top spoonfuls light and brothy while the bottom stays rich and thick.
 
 ## Ingredient Table
 
@@ -77,9 +77,9 @@ A methodical layered approach to chicken tortilla soup built in three distinct s
 
 ## Chef's Notes
 - The Principle of Stratification: Standard chicken tortilla soups become a homogenous, soggy slurry within minutes of serving. Anchoring the seasoned chili-masa foundation at the base of the bowl and gently ladling the clear, tortilla-steeped broth on top creates an evolving culinary progression: a light, restorative broth on the initial spoonfuls that gradually yields to a rich, velvety, chili-thickened finish at the bottom.
-- Gelatin as Collagen Mimic: Commercial store-bought chicken stock is thin and lacks natural gelatinized collagen. Blooming 1 1/2 tsp unflavored powdered gelatin in cold water before whisking it into the hot stock gives the broth the lip-coating richness and viscosity of an authentic all-day simmered stock without clouding its golden clarity.
-- Toasting the Tortilla: Charring the dry corn tortilla in a skillet or directly over an open flame until spotted with blistered black flecks unlocks nutty pyrazines. Steeping this charred tortilla directly in simmering broth transfers deep toasted-corn flavor without dumping dissolving starches into the soup.
-- Maintaining Crisp Shards: Always fry fresh corn tortilla strips in 350°F (175°C) oil until pale golden and crisp, and add them strictly tableside right before eating so they retain their audible crunch against the tender chicken and sweet corn.
+- Gelatin in Store-Bought Stock: Boxed chicken stock is thin compared to homemade. Blooming 1 1/2 tsp unflavored gelatin in cold water before whisking it in gives the broth better body without clouding it.
+- Toasting the Tortilla: Charring a dry corn tortilla in a skillet or over a burner until spotted with dark flecks adds roasted corn flavor when steeped in the broth without making it starchy.
+- Crisp Tortilla Strips: Fry fresh corn tortilla strips at 350°F (175°C) until pale golden and add them right before serving so they stay crisp.
 
 ## Timing Chart
 | Phase | Duration (min) |

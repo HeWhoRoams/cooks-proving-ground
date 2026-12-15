@@ -11,13 +11,13 @@ source_files:
 # Seder Brisket
 
 ## Dish Overview
-A double-scaled, precision-engineered brisket utilizing a 12-hour dry brine and 30-hour thermal immersion. 20–24 Servings.
+A large-batch brisket made with a 12-hour dry brine and a 30-hour sous vide cook, finished with a sweet-tart apricot, cherry, and vinegar pan gravy. 20–24 Servings.
 
 ## Why This Recipe Works
-- A 12-hour dry brine at 0.75% salt-by-weight deeply seasons the dense pectoral muscle while allowing proteins to retain maximum moisture during extended cooking.
-- Splitting a 20-pound packer brisket into two manageable halves doubles surface area for aggressive Maillard browning prior to immersion.
-- Extended 30-hour thermal immersion at 155°F (68°C) completely hydrolyzes tough collagen into rich gelatin without drying out lean flat fibers.
-- Blending the aromatics, dried fruit, cherry juice, and braising liquids into a smooth reduction—then mounting with cold butter—creates an intensely glossy, sweet-tart gravy that coats every slice.
+- A 12-hour dry brine at 0.75% salt by weight seasons the meat all the way through and helps it hold moisture during the long cook.
+- Splitting a 20-pound packer brisket in half makes it manageable to sear and doubles the browned surface area.
+- Cooking sous vide for 30 hours at 155°F (68°C) breaks down tough collagen into gelatin without drying out the leaner flat.
+- Blending the aromatics, dried apricots, cherry juice, and braising juices into a smooth sauce and whisking in cold butter gives a glossy gravy that coats each slice.
 
 ## Ingredient Table
 

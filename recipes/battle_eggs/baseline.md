@@ -11,14 +11,14 @@ source_files:
 # Smoked Bacon-Wrapped Battle Eggs
 
 ## Dish Overview
-Crispy hardwood-smoked bacon cocooned around tender, seasoned beef chuck and sweet steamed onion petals, encasing a molten, stretchy mozzarella cheese core. Rich, smoky, and primal, this game-day centerpiece delivers crackling pork, savory beef fond, and a dramatic melted cheese reveal in every bite. Serves 6 (yields 6 large eggs).
+Smoked bacon wrapped around seasoned ground beef chuck, softened sweet onion petals, and a melted mozzarella core. Serves 6 (yields 6 large eggs).
 
 ## Why This Recipe Works
-- Chilling or briefly freezing the mozzarella cheese segments prevents them from liquefying and blowing through the meat shell before the bacon crisps.
-- Softening the large outer onion petals via steam or blanching makes them pliable enough to form a seamless heat shield that traps steam and keeps the beef juicy.
-- Wrapping with two to three overlapping strips of standard-cut bacon ensures complete surface coverage, basting the beef with rendered fat as it cooks.
-- Low-and-slow smoking at 260°F (127°C) gently cooks the beef through while dehydrating the bacon exterior so it crisps without shrinking away or bursting.
-- Resting the eggs for 5 minutes before slicing allows the molten cheese core to stabilize slightly so it pulls in dramatic ribbons rather than spilling onto the cutting board.
+- Chilling or briefly freezing the mozzarella sticks keeps them from melting out through the beef before the bacon crisps.
+- Steaming or blanching the outer onion layers softens them so they wrap tightly around the meat and hold moisture in.
+- Overlapping two to three strips of standard-cut bacon covers the whole exterior and bastes the beef as the fat renders.
+- Smoking at 260°F (127°C) cooks the beef evenly while rendering and crisping the bacon without splitting the shell.
+- Resting for 5 minutes before slicing lets the cheese thicken slightly so it stays inside when cut.
 
 ## Ingredient Table
 

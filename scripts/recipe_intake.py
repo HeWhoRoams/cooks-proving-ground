@@ -622,14 +622,14 @@ class SeriousEatsSynthesizer:
             cook_time = "12 mins"
         elif "tortilla_soup" in slug:
             title = "Layered Chicken Tortilla Soup"
-            overview = "A methodical layered approach to chicken tortilla soup built in three distinct strata: an aromatic broth steeped with toasted corn tortillas and dried ancho chile, blistered chicken and sweet corn solids, and a rich, bottom-anchored chili-masa foundation that naturally stratifies in the bowl."
+            overview = "A layered chicken tortilla soup built in three parts: broth steeped with toasted corn tortillas and dried ancho chile, seared chicken and sweet corn, and a thick chili-masa base at the bottom of the bowl."
             yields_str = "Serves 4 generous bowls"
             servings = 4
             prep_time = "20 mins"
             cook_time = "35 mins"
         elif "chili_de_niles" in slug or "chili" in slug:
             title = "Chili de Niles"
-            overview = "A definitive Texas-meets-Oaxaca chili built on culinary precision. Features hand-chopped, double-seared beef short ribs, a complex toasted purée of four Mexican chile varieties, and a deep umami foundation of unsweetened dark chocolate, freshly ground coffee, oil-packed anchovies, soy sauce, and Marmite."
+            overview = "A Texas-meets-Oaxaca chili made with hand-chopped, double-seared beef short ribs, a toasted purée of four dried Mexican chiles, and a savory base of unsweetened dark chocolate, espresso-ground coffee, oil-packed anchovies, soy sauce, and Marmite."
             yields_str = "Serves 8 to 10"
             servings = 8
             prep_time = "45 mins"
@@ -1108,15 +1108,15 @@ class SeriousEatsSynthesizer:
             points.append("Combining Cheez Whiz with shredded low-moisture mozzarella gives the best of both worlds: sodium citrate and emulsifiers from the processed cheese create a smooth, velvety sauce that prevents the mozzarella from breaking or separating into grease.")
             points.append("A spoonful of Sriracha paste cuts through the intense dairy fat and rich ribeye with lactic acid, garlic, and vinegar brightness, balancing each bite.")
         elif "tortilla_soup" in ing_text or "tortilla" in title.lower():
-            points.append("Steeping a charred corn tortilla and dried ancho chile directly in simmering broth infuses deep roasted masa essence and dried-fruit undertones without creating a cloudy starch slurry.")
-            points.append("Blooming unflavored gelatin into store-bought low-sodium chicken stock replaces missing collagen, yielding a rich, lip-coating mouthfeel and luscious body.")
-            points.append("Sautéing tomato paste and ground cumin in hot neutral oil blooms oil-soluble flavor compounds and eliminates raw spice astringency.")
-            points.append("Plating with the chili-masa foundation at the bowl bottom allows the soup to stratify naturally, creating an evolving eating experience from clean broth to rich chili finish.")
+            points.append("Steeping a toasted corn tortilla and dried ancho chile in simmering broth adds roasted corn and mild chile flavor without turning the broth cloudy.")
+            points.append("Blooming unflavored gelatin into store-bought chicken stock adds body and mouthfeel closer to homemade stock.")
+            points.append("Cooking tomato paste and ground cumin in hot oil removes raw spice harshness and deepens their flavor.")
+            points.append("Spooning the chili-masa paste into the bottom of the bowl first keeps the top spoonfuls light and brothy while the bottom stays rich and thick.")
         elif "chili" in title.lower() or "niles" in title.lower() or ("short rib" in ing_text and "ancho" in ing_text):
-            points.append("Brining dried kidney beans in a 1.5% salt solution replaces calcium and magnesium in the skins with sodium, ensuring uniform tenderness without blowout during the long braise.")
-            points.append("A double-sear technique—first hard-searing whole bone-in ribs to build fond, then re-searing hand-chopped cubes in rendered fat—maximizes Maillard flavor compounds.")
-            points.append("Layering five synergistic umami boosters (anchovies, soy sauce, Marmite, tomato paste, and dark chocolate) exponentially magnifies savory depth.")
-            points.append("Deglazing with high-proof spirits (bourbon or vodka) dissolves alcohol-soluble aromatic compounds in the chiles and tomatoes that water and broth cannot extract.")
+            points.append("Brining dried kidney beans in a 1.5% salt solution softens the skins so they cook evenly without splitting during the long braise.")
+            points.append("Double-searing the beef, first as whole bone-in ribs to build fond and again as hand-chopped cubes in rendered fat, adds deep browned flavor without drying out the meat.")
+            points.append("Layering anchovies, soy sauce, Marmite, tomato paste, and dark chocolate deepens the beefy flavor without making any single ingredient stand out.")
+            points.append("Deglazing with bourbon or vodka pulls alcohol-soluble flavors from the chiles and tomatoes that broth alone leaves behind.")
         elif "beef" in ing_text or "rib" in ing_text:
             points.append("High-heat browning builds an intense Maillard fond on the bottom of the pan that enriches the sauce with savory depth.")
             points.append("Low, steady simmering gently renders intramuscular collagen into velvety gelatin for spoon-tender meat.")

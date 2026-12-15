@@ -23,6 +23,21 @@ class ProcedureStep(BaseModel):
     duration_minutes: Optional[int] = None
 
 
+class PrepItem(BaseModel):
+    id: str
+    text: str
+    tokens: List[QuantityToken] = Field(default_factory=list)
+    category: str = "prep"  # "knife_work" | "measure_stage" | "setup"
+    optional: bool = True
+
+
+class PrepGroup(BaseModel):
+    id: str
+    title: str
+    subtitle: str = ""
+    items: List[PrepItem] = Field(default_factory=list)
+
+
 class IngredientItem(BaseModel):
     name: str
     qty_metric: str = ""
@@ -78,6 +93,8 @@ class VariantRecipe(BaseModel):
     ingredient_sections: List[IngredientSection] = Field(default_factory=list)
     ingredients: List[IngredientItem] = Field(default_factory=list)
     mise_en_place: List[str] = Field(default_factory=list)
+    prep_groups: List[PrepGroup] = Field(default_factory=list)
+    prep_source: Literal["authored", "generated", "none"] = "none"
     procedure: List[ProcedureStep] = Field(default_factory=list)
     timing: Dict[str, Any] = Field(default_factory=dict)
     plating_notes: List[str] = Field(default_factory=list)
@@ -148,7 +165,7 @@ class FieldNotesResponse(BaseModel):
 class VaultStatus(BaseModel):
     mode: str = "local"  # "git" | "local" | "starter"
     cookbook_title: str = "Cook's Proving Ground"
-    cookbook_subtitle: str = "Empirical Gastronomy & Flavor Trials • Powered by AutoMise"
+    cookbook_subtitle: str = "Personal Recipe Vault & Kitchen Notes"
     cookbook_author: str = "AutoMise"
     vault_root: str = ""
     recipes_dir: str = "recipes"

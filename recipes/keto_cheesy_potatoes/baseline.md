@@ -11,12 +11,12 @@ source_files:
 # Keto Funeral Cheesy Potatoes Casserole
 
 ## Dish Overview
-A comfort-food Midwestern classic re-engineered for keto: low-carb root vegetables parboiled in vinegar water to preserve toothsome chew, folded into a scratch keto cream of chicken soup with sharp cheddar and sour cream, baked until bubbling and golden.
+Midwestern funeral potatoes adapted for keto: turnips, rutabaga, cauliflower, and radishes parboiled in vinegar water so they stay firm, folded into a scratch cheddar and sour cream sauce, and baked until bubbling and golden.
 
 ## Why This Recipe Works
-- Parboiling in vinegar water hardens vegetable cell walls so cubes hold their shape during prolonged baking.
-- A scratch cream cheese and heavy cream reduction replaces canned condensed soup without artificial thickeners.
-- Combining melted butter with full-fat sour cream and sharp cheddar creates a rich, break-resistant cheese sauce.
+- Parboiling the root vegetables in vinegar water keeps the cubes firm instead of turning mushy in the oven.
+- A scratch cream cheese and heavy cream sauce replaces canned condensed soup without wheat flour.
+- Mixing melted butter, full-fat sour cream, and sharp cheddar keeps the sauce rich and smooth as it bakes.
 
 ## Ingredient Table
 ### For the Parboiled Vegetable Base

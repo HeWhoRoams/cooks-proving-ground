@@ -11,12 +11,12 @@ source_files:
 # Velvety Coastal Crab Bisque
 
 ## Dish Overview
-A hyper-emulsified crustacean soup utilizing deep aromatic blooming in salted butter, a delicate dry sherry reduction, sharp cheddar, heavy cream, and sweet jumbo lump crab meat.
+A smooth, rich crab bisque built on butter-sweated shallots and celery, dry sherry, sharp cheddar, heavy cream, and sweet jumbo lump crab meat.
 
 ## Why This Recipe Works
-- Blooming Old Bay and lemon pepper directly in foaming butter extracts fat-soluble aromatic terpenes before liquids are introduced.
-- Immersion blending the sweated shallots and celery directly into the roux base creates micro-aeration and ultra-smooth viscosity.
-- Folding whole lump crab at the very end off high heat preserves delicate muscle fibers and natural sweetness.
+- Blooming Old Bay and lemon pepper directly in foaming butter brings out their aroma before the liquids go in.
+- Blending the sweated shallots and celery right into the roux base makes the soup smooth without needing extra flour.
+- Folding in the lump crab off heat at the very end keeps the pieces intact and preserves their sweet flavor.
 
 ## Ingredient Table
 ### For the Aromatics & Roux

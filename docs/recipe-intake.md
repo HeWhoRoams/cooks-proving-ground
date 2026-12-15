@@ -18,7 +18,8 @@ Paste a recipe into the Hermes Slack conversation. The recipe intake workflow wi
 4. Write a structured concept (`status: idea`) or cookable starting draft (`status: prototype`) to `recipes/<slug>/baseline.md`. Only recipes that have been physically cooked and vetted should carry `status: proven` (use `status: testing` while actively iterating after a first cook).
 5. Write `.livingkitchen/<slug>/flavor_profile.md`.
 6. Validate the recipe and preserve uncertainty instead of inventing measurements.
-7. Verify AutoMise is serving the same vault and that the recipe appears in `/api/dishes`.
+7. Write plain, concrete kitchen prose: avoid hype words (`quintessential`, `elevated`, `definitive`, `food-science engineered`), pseudo-science jargon, decorative emojis, and em dashes as sentence connectors.
+8. Verify AutoMise is serving the same vault and that the recipe appears in `/api/dishes`.
 
 The recipe should appear after refreshing the AutoMise page. Open it directly with:
 

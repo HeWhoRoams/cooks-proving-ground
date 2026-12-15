@@ -238,9 +238,9 @@ class CookbookVault:
             else "Cook's Proving Ground"
         )
         default_subtitle = (
-            "Open-Source Culinary Compiler & Kitchen Companion"
+            "Starter Cookbook & Kitchen Companion"
             if mode == "starter"
-            else "Empirical Gastronomy & Flavor Trials • Powered by AutoMise"
+            else "Personal Recipe Vault & Kitchen Notes"
         )
 
         return VaultStatus(

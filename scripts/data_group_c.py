@@ -385,7 +385,7 @@ GROUP_C: Dict[str, DishDefinition] = {
     "supreme_meatloaf": DishDefinition(
         slug="supreme_meatloaf",
         title="Supreme Meatloaf",
-        overview="A food-science engineered meatloaf utilizing a hydrated gelatin and buttermilk panade, hard-seared mushroom umami paste, 50/50 pork and beef chuck, Alpine Gruyère, and a triple-lacquered cider-bourbon fish sauce glaze.",
+        overview="A juicy 50/50 pork and beef chuck meatloaf bound with a gelatin and buttermilk panade, sautéed cremini mushrooms, Gruyère cheese, and a tangy cider-vinegar glaze.",
         yields="Serves 6 to 8",
         servings=7,
         prep_time="40 mins",
@@ -449,8 +449,8 @@ GROUP_C: Dict[str, DishDefinition] = {
             "Allow the mushroom-vegetable-gelatin reduction to cool fully before adding to raw ground meat to avoid melting internal pork fat.",
         ],
         chefs_notes=[
-            "The Gelatin-Buttermilk Panade: Rather than relying on simple breadcrumbs, gelatin blooming in stock and buttermilk creates a collagen-rich gel network that holds juices inside the meat crumb during high heat.",
-            "Glutamate Synergy: Anchovy, Marmite, cremini mushrooms, and soy sauce provide massive glutamic and inosinic acid synergy, exponentially boosting beef savoriness without fishy taste.",
+            "Gelatin-Buttermilk Panade: Blooming gelatin in stock and buttermilk with torn bread holds juices inside the meatloaf while it bakes.",
+            "Savory Base: Anchovies, Marmite, browned cremini mushrooms, and soy sauce deepen the beef and pork flavor without tasting fishy.",
         ],
         why_it_works=[
             "A gelatin-infused buttermilk panade binds meat fibers, retaining moisture without greasy weeping.",
@@ -610,7 +610,7 @@ GROUP_C: Dict[str, DishDefinition] = {
     "thai_peanut_wing_sauce": DishDefinition(
         slug="thai_peanut_wing_sauce",
         title="Thai Peanut Wing Sauce (Chili-Peanut Emulsion)",
-        overview="A high-adhesion chili-peanut emulsion engineered specifically for poultry, featuring warm ginger, sharp garlic, Huy Fong fermented chili, coconut milk, and crushed peanuts.",
+        overview="A thick, glossy chili-peanut wing sauce made with natural peanut butter, coconut milk, chili-garlic sauce, ginger, garlic, lime juice, and crushed roasted peanuts.",
         yields="Yields 2 cups (approx. 475 ml)",
         servings=6,
         prep_time="5 mins",
@@ -652,8 +652,8 @@ GROUP_C: Dict[str, DishDefinition] = {
             "Hydrate the garlic and ginger powder in the cold coconut milk before applying heat to prevent clump formation.",
         ],
         chefs_notes=[
-            "High-Adhesion Emulsion: Simmering natural peanut butter with high-fat coconut milk creates a tight oil-in-water emulsion that clings tenaciously to crispy fried poultry skin.",
-            "Late Acid Addition: Adding fresh lime juice off heat preserves volatile citrus terpenes and prevents heat-induced dairy protein curling in coconut milk.",
+            "Thick Wing Glaze: Simmering natural peanut butter with full-fat coconut milk makes a thick sauce that coats fried or baked wings without sliding off.",
+            "Add Lime Off Heat: Stirring fresh lime juice in off the heat keeps the citrus flavor bright and helps prevent the coconut milk from splitting.",
         ],
         why_it_works=[
             "Cold spice hydration prevents clumped garlic and ginger in high-fat liquids.",
@@ -833,13 +833,13 @@ GROUP_C: Dict[str, DishDefinition] = {
             "Have the dressing whisked and garnishes prepped before frying begins, as sprouts must be tossed while screaming hot.",
         ],
         chefs_notes=[
-            "Vegetal Sponge Principle: Deep-frying flashes internal moisture out of the sprout leaves, creating dry, hollow micro-chambers that suction up the coconut-lime sauce like a sponge upon contact.",
-            "Chicharrón Crunch Shield: Folding in crushed pork rinds and peanuts at the very last second before plating guarantees explosive crunch without sogginess.",
+            "Soaking Up the Sauce: Deep-frying drives moisture out of the outer leaves so they crisp up and soak in the coconut-lime dressing when tossed hot.",
+            "Add Crunch Last: Fold in the crushed pork rinds and peanuts right before serving so they stay crisp.",
         ],
         why_it_works=[
-            "Deep-frying produces shattering crisp leaves that cannot be achieved by standard steaming or gentle roasting.",
-            "An unheated coconut-lime emulsion preserves bright citric punch and sharp jalapeño heat.",
-            "A dual garnish of smashed peanuts and pork rinds delivers deep multidimensional crunch.",
+            "Deep-frying crisps the outer leaves in a way steaming or gentle roasting cannot match.",
+            "Keeping the coconut-lime dressing unheated preserves fresh lime brightness and raw jalapeño bite.",
+            "Crushed peanuts and pork rinds folded in right before serving add crunch.",
         ],
         flavor_axes=[
             {"name": "Sweet", "score": 5}, {"name": "Tang", "score": 8}, {"name": "Bitter", "score": 3},

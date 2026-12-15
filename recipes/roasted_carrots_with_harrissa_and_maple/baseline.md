@@ -74,6 +74,6 @@ Carrots parboiled in salted water and steam-dried to concentrate natural sugars,
 - Serving size (g): 200 g
 
 ## Chef's Notes & Kitchen Science
-- The Split-Glaze Secret: Tossing half the glaze before roasting caramelizes the sugars into a chewy lacquer, while drizzling the unroasted half over the finished dish provides bright raw harissa chili punch.
-- Crème Fraîche Temperature Contrast: Spreading cold crème fraîche on the platter under the sizzling roasted carrots creates an exquisite hot-and-cold mouthfeel while taming spicy capsaicin.
+- Split Glaze: Tossing half the harissa-maple glaze on before roasting lets the sugars caramelize, while drizzling the rest after roasting keeps a fresh, spicy hit.
+- Cold Crème Fraîche Base: Spreading cold crème fraîche under the hot carrots adds a cool contrast that balances the harissa heat.
 

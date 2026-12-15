@@ -11,12 +11,12 @@ source_files:
 # Thai Peanut Wing Sauce (Chili-Peanut Emulsion)
 
 ## Dish Overview
-A high-adhesion chili-peanut emulsion engineered specifically for poultry, featuring warm ginger, sharp garlic, Huy Fong fermented chili, coconut milk, and crushed peanuts.
+A thick, glossy chili-peanut wing sauce made with natural peanut butter, coconut milk, chili-garlic sauce, ginger, garlic, lime juice, and crushed roasted peanuts.
 
 ## Why This Recipe Works
-- Cold spice hydration prevents clumped garlic and ginger in high-fat liquids.
-- Simmering peanut fats with coconut cream yields an unctuous emulsion with exceptional cling.
-- Late lime addition balances earthy legumes with high citric brightness.
+- Mixing the garlic and ginger powder into cool liquid first keeps them from clumping.
+- Simmering natural peanut butter with full-fat coconut milk produces a thick sauce that sticks well to crispy wings.
+- Adding fresh lime juice off the heat keeps the sauce bright and cuts through the rich peanuts.
 
 ## Ingredient Table
 ### For the Sauce Emulsion
@@ -91,6 +91,6 @@ A high-adhesion chili-peanut emulsion engineered specifically for poultry, featu
 - Serving size (g): 80 g
 
 ## Chef's Notes & Kitchen Science
-- High-Adhesion Emulsion: Simmering natural peanut butter with high-fat coconut milk creates a tight oil-in-water emulsion that clings tenaciously to crispy fried poultry skin.
-- Late Acid Addition: Adding fresh lime juice off heat preserves volatile citrus terpenes and prevents heat-induced dairy protein curling in coconut milk.
+- Thick Wing Glaze: Simmering natural peanut butter with full-fat coconut milk makes a thick sauce that coats fried or baked wings without sliding off.
+- Add Lime Off Heat: Stirring fresh lime juice in off the heat keeps the citrus flavor bright and helps prevent the coconut milk from splitting.
 

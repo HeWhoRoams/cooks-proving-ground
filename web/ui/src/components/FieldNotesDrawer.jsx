@@ -1,12 +1,13 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { FileText, FlaskConical, Mic, MicOff } from 'lucide-react';
 
 const COMMON_TAGS = [
-  { id: 'heat', label: '🔥 Heat Level' },
-  { id: 'timing', label: '⏱️ Timing' },
-  { id: 'seasoning', label: '🧂 Seasoning' },
-  { id: 'acid', label: '🍋 Acid / Tang' },
-  { id: 'texture', label: '💧 Moisture / Texture' },
-  { id: 'idea', label: '💡 Tweak Idea' },
+  { id: 'heat', label: 'Heat Level' },
+  { id: 'timing', label: 'Timing' },
+  { id: 'seasoning', label: 'Seasoning' },
+  { id: 'acid', label: 'Acid / Tang' },
+  { id: 'texture', label: 'Moisture / Texture' },
+  { id: 'idea', label: 'Tweak Idea' },
 ];
 
 export default function FieldNotesDrawer({
@@ -291,7 +292,7 @@ export default function FieldNotesDrawer({
                 value={noteText}
                 onChange={handleTextChange}
                 rows={3}
-                placeholder="Log cooking temperatures, timing deltas, moisture levels, or ingredient tweaks to stage as a recipe issue..."
+                placeholder="Log cook times, heat adjustments, seasoning tweaks, or what to change next time..."
                 className="w-full bg-[#fbfaf8] border border-stone-300 rounded-md p-3 text-sm font-serif text-[#111111] placeholder:text-stone-400 focus:border-[#c8102e] focus:bg-white outline-none transition"
               />
 
@@ -344,7 +345,7 @@ export default function FieldNotesDrawer({
                   }`}
                   title="Hands-free kitchen voice dictation via Web Speech API"
                 >
-                  <span className="text-sm">🎙️</span>
+                  {isListening ? <MicOff size={13} aria-hidden="true" /> : <Mic size={13} aria-hidden="true" />}
                   <span>{isListening ? 'Stop Mic' : 'Voice Dictate'}</span>
                 </button>
               ) : (
@@ -406,12 +407,12 @@ export default function FieldNotesDrawer({
               </div>
             ) : notes.length === 0 ? (
               <div className="text-center py-8 px-4 bg-white border border-dashed border-stone-200 rounded-lg">
-                <div className="text-2xl mb-1">🔬</div>
+                <FlaskConical size={22} className="mx-auto mb-2 text-stone-400" aria-hidden="true" />
                 <div className="text-xs font-serif font-semibold text-stone-700">
-                  No Recipe Issues Staged Yet
+                  No field notes yet
                 </div>
                 <div className="text-[11px] text-stone-400 font-sans mt-1 max-w-xs mx-auto">
-                  Record live observations while cooking. Each note targets a specific recipe file and stages as a GitHub Issue on your cookbook repository.
+                  Record what happens while cooking. Notes target this recipe file and can be pushed as GitHub Issues.
                 </div>
               </div>
             ) : (
@@ -441,14 +442,14 @@ export default function FieldNotesDrawer({
                               className="bg-emerald-50 text-emerald-800 border border-emerald-200 hover:bg-emerald-100 px-1.5 py-0.5 rounded font-bold transition"
                               title="View Issue on GitHub"
                             >
-                              🟢 Issue #{n.issue_number} ↗
+                              Issue #{n.issue_number} ↗
                             </a>
                           ) : (
                             <span
                               className="bg-amber-50 text-amber-800 border border-amber-200 px-1.5 py-0.5 rounded font-medium"
-                              title="Staged locally — ready to push to GitHub Issues"
+                              title="Staged locally, ready to push to GitHub Issues"
                             >
-                              🟡 Staged Issue
+                              Staged
                             </span>
                           )}
                           {n.step_number && (
@@ -461,7 +462,10 @@ export default function FieldNotesDrawer({
 
                       {/* Target Recipe File Path */}
                       <div className="text-[11px] font-mono text-stone-500 flex items-center justify-between">
-                        <span>📄 {fileTarget}</span>
+                        <span className="inline-flex items-center gap-1">
+                          <FileText size={11} aria-hidden="true" />
+                          <span>{fileTarget}</span>
+                        </span>
                         <span className="text-[#c8102e] font-semibold">{n.variant}</span>
                       </div>
 

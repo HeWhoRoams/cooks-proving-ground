@@ -225,7 +225,7 @@ full_html = f'''<!DOCTYPE html>
             COOK'S <span class="text-[#c8102e]">PROVING GROUND</span>
           </div>
           <div class="text-[10px] uppercase font-mono tracking-widest text-[#777777]">
-            Empirical Gastronomy, Live Fire &amp; Flavor Trials • Powered by AutoMise
+            Personal Recipe Vault &amp; Kitchen Notes
           </div>
         </div>
 
@@ -348,69 +348,6 @@ full_html = f'''<!DOCTYPE html>
         </div>
       </section>
 
-      <!-- Serious Eats Culinary Science Featurettes -->
-      <section class="bg-white border border-[#e6e4df] rounded-lg p-6 sm:p-8 space-y-6">
-        <div class="border-b border-stone-100 pb-3 flex items-baseline justify-between">
-          <h2 class="text-xl sm:text-2xl font-serif font-bold text-[#111111] tracking-tight">
-            Culinary Science &amp; Test Kitchen Principles
-          </h2>
-          <span class="text-[11px] font-mono text-[#777777] uppercase tracking-wider">
-            The Proving Ground Philosophy
-          </span>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-[#333333] font-serif">
-          <div class="space-y-2 border-l-2 border-[#c8102e] pl-4">
-            <h3 class="font-bold text-base text-[#111111]">
-              1. Maillard Fond &amp; Deep Caramelization
-            </h3>
-            <p class="text-stone-600 leading-relaxed text-xs">
-              Hard-searing proteins over dry, high heat causes amino acids and sugars to recombine into hundreds of savory flavor compounds that form the bedrock of complex braises.
-            </p>
-          </div>
-
-          <div class="space-y-2 border-l-2 border-stone-300 pl-4">
-            <h3 class="font-bold text-base text-[#111111]">
-              2. Moisture Barriers in Stuffed Meats
-            </h3>
-            <p class="text-stone-600 leading-relaxed text-xs">
-              Enclosing melting cheese inside steamed allium petals prevents hot steam from escaping and stops dairy fat blowouts before the exterior bacon or crust has crisped.
-            </p>
-          </div>
-
-          <div class="space-y-2 border-l-2 border-stone-300 pl-4">
-            <h3 class="font-bold text-base text-[#111111]">
-              3. Toasting Whole Dried Chiles
-            </h3>
-            <p class="text-stone-600 leading-relaxed text-xs">
-              Gently dry-roasting whole dried Mexican chiles in a Dutch oven awakens delicate volatile essential oils, unlocking deep dried-fruit and smoky notes without scorching.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Test Kitchen Dispatch Newsletter Box -->
-      <section class="bg-stone-100 border border-stone-200 rounded-lg p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-        <div class="space-y-1 max-w-xl text-center sm:text-left">
-          <h3 class="text-lg font-serif font-bold text-[#111111]">
-            The Test Kitchen Dispatch
-          </h3>
-          <p class="text-xs text-stone-600 font-serif leading-relaxed">
-            Every recipe in Cook's Proving Ground is empirically developed, stress-tested for real fire and weeknight cooking, and compiled with AutoMise.
-          </p>
-        </div>
-
-        <div class="flex items-center space-x-2 w-full sm:w-auto">
-          <input
-            type="email"
-            placeholder="Enter your email"
-            class="bg-white border border-stone-300 text-xs rounded px-3 py-2 text-[#111111] outline-none focus:border-[#c8102e] w-full sm:w-56"
-          />
-          <button class="px-4 py-2 bg-[#c8102e] hover:bg-[#a30c24] text-white font-semibold text-xs rounded uppercase tracking-wider transition shrink-0">
-            Subscribe
-          </button>
-        </div>
-      </section>
     </div>
 
     <!-- VIEW 2: RECIPE VIEWER PAGE -->
@@ -590,7 +527,7 @@ full_html = f'''<!DOCTYPE html>
     const VARIANT_NAMES = {{
       baseline: 'Classic',
       weeknight: 'Weeknight Quick',
-      marriage: 'Elevated Restaurant',
+      marriage: 'Dinner Party',
       keto: 'Low-Carb / Keto',
       dairyfree: 'Dairy-Free',
       vegetarian: 'Vegetarian',

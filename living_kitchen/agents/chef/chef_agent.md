@@ -23,6 +23,7 @@ Author the canonical baseline recipe as a human-ready file at `recipes/<dish>/ba
 5. Macro estimates derived from `global_macro_reference.json`; values rounded to nearest whole calorie/gram.
 6. Write to fixed path `recipes/<dish>/baseline.md`. No version suffix; frontmatter `version` increments per plan.
 7. Document supporting artifacts inside `.livingkitchen/<dish>/` using same frontmatter structure.
+8. Write plain, concrete kitchen prose: avoid inflated food-magazine hype (`quintessential`, `elevated`, `definitive`, `hyper-emulsified`, `food-science engineered`), fabricated chemistry jargon, decorative emojis, and em dashes as sentence connectors.
 
 ## Workflow
 1. Load global memory + schema; note ingredient confidence shifts, flavor trends, macro biases.

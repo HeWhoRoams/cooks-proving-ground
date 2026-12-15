@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { RefreshCw, Settings } from 'lucide-react';
 
 export default function VaultStatusBar({
   vaultStatus,
@@ -88,18 +89,20 @@ export default function VaultStatusBar({
               type="button"
               onClick={onSync}
               disabled={syncing}
-              className="px-2 py-0.5 rounded bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 transition cursor-pointer disabled:opacity-50"
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 transition cursor-pointer disabled:opacity-50"
               title="Pull latest recipes from Git & push staged field note issues"
             >
-              {syncing ? '↻ Syncing...' : '↻ Sync Vault'}
+              <RefreshCw size={11} className={syncing ? 'animate-spin' : ''} aria-hidden="true" />
+              <span>{syncing ? 'Syncing...' : 'Sync Vault'}</span>
             </button>
             <button
               type="button"
               onClick={openModal}
-              className="px-2 py-0.5 rounded bg-stone-800 hover:bg-[#c8102e] text-stone-200 hover:text-white border border-stone-700 transition cursor-pointer"
+              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-stone-800 hover:bg-[#c8102e] text-stone-200 hover:text-white border border-stone-700 transition cursor-pointer"
               title="Configure Cookbook Git Repository or Local Vault Path"
             >
-              ⚙️ Repo Source
+              <Settings size={11} aria-hidden="true" />
+              <span>Repo Source</span>
             </button>
           </div>
         </div>
@@ -111,7 +114,7 @@ export default function VaultStatusBar({
             <div className="flex items-center justify-between border-b border-stone-200 pb-3">
               <div>
                 <div className="text-[10px] font-mono uppercase tracking-widest text-[#c8102e] font-bold">
-                  AutoMise Decoupled Engine
+                  Vault Settings
                 </div>
                 <h3 className="text-lg font-serif font-bold text-[#111111]">
                   Cookbook Repository Source

@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Search } from 'lucide-react';
 import StatusBadge from './StatusBadge';
 import { SORT_PRIORITY, STATUS_META, getStatusMeta } from './recipeStatus';
 
@@ -26,14 +27,14 @@ const CATEGORIES = [
 const VARIANT_LABELS = {
   baseline: 'Classic',
   weeknight: 'Weeknight Quick',
-  marriage: 'Elevated Restaurant',
+  marriage: 'Dinner Party',
   keto: 'Low-Carb / Keto',
   dairyfree: 'Dairy-Free',
   vegetarian: 'Vegetarian',
   vegan: '100% Plant-Based',
 };
 
-export default function HomePage({ dishes, onSelectDish }) {
+export default function HomePage({ dishes, onSelectDish, cookbookSubtitle }) {
   const [selectedCategory, setSelectedCategory] = useState('All Recipes');
   const [selectedStatus, setSelectedStatus] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -110,7 +111,7 @@ export default function HomePage({ dishes, onSelectDish }) {
               COOK'S <span className="text-eats-red">PROVING GROUND</span>
             </div>
             <div className="text-[10px] uppercase font-mono tracking-widest text-eats-muted">
-              Empirical Gastronomy &amp; Flavor Trials • Powered by AutoMise
+              {cookbookSubtitle || 'Personal Recipe Vault & Kitchen Notes'}
             </div>
           </div>
 
@@ -123,8 +124,8 @@ export default function HomePage({ dishes, onSelectDish }) {
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full bg-[#fbfaf8] border border-stone-300 hover:border-eats-black text-eats-black text-xs rounded px-3 py-2 pl-8 focus:ring-1 focus:ring-eats-red focus:border-eats-red outline-none transition"
             />
-            <div className="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-stone-400 text-xs">
-              🔍
+            <div className="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none text-stone-400">
+              <Search size={13} aria-hidden="true" />
             </div>
             {searchQuery && (
               <button
@@ -375,83 +376,16 @@ export default function HomePage({ dishes, onSelectDish }) {
             </div>
           )}
         </div>
-
-        {/* Culinary Science & Proving Ground Highlights */}
-        <section className="bg-white border border-eats-border rounded-lg p-6 sm:p-8 space-y-6">
-          <div className="border-b border-stone-100 pb-3 flex items-baseline justify-between">
-            <h2 className="text-xl sm:text-2xl font-serif font-bold text-eats-black tracking-tight">
-              Culinary Science &amp; Test Kitchen Principles
-            </h2>
-            <span className="text-[11px] font-mono text-eats-muted uppercase tracking-wider">
-              The Proving Ground Philosophy
-            </span>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs sm:text-sm text-eats-charcoal font-serif">
-            <div className="space-y-2 border-l-2 border-eats-red pl-4">
-              <h3 className="font-bold font-serif text-base text-eats-black">
-                1. Maillard Fond &amp; Deep Caramelization
-              </h3>
-              <p className="text-stone-600 leading-relaxed text-xs">
-                Hard-searing proteins over dry, high heat causes amino acids and sugars to recombine into hundreds of savory flavor compounds that form the bedrock of complex braises.
-              </p>
-            </div>
-
-            <div className="space-y-2 border-l-2 border-stone-300 pl-4">
-              <h3 className="font-bold font-serif text-base text-eats-black">
-                2. Moisture Barriers in Stuffed Meats
-              </h3>
-              <p className="text-stone-600 leading-relaxed text-xs">
-                Enclosing melting cheese inside steamed allium petals prevents hot steam from escaping and stops dairy fat blowouts before the exterior bacon or crust has crisped.
-              </p>
-            </div>
-
-            <div className="space-y-2 border-l-2 border-stone-300 pl-4">
-              <h3 className="font-bold font-serif text-base text-eats-black">
-                3. Toasting Whole Dried Chiles
-              </h3>
-              <p className="text-stone-600 leading-relaxed text-xs">
-                Gently dry-roasting whole dried Mexican chiles in a Dutch oven awakens delicate volatile essential oils, unlocking deep dried-fruit and smoky notes without scorching.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Editorial Test Kitchen Dispatch Box */}
-        <section className="bg-stone-100 border border-stone-200 rounded-lg p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="space-y-1 max-w-xl text-center sm:text-left">
-            <h3 className="text-lg font-serif font-bold text-eats-black">
-              The Test Kitchen Dispatch
-            </h3>
-            <p className="text-xs text-stone-600 font-serif leading-relaxed">
-              From raw ideas and untested prototypes to proven baselines, every dish in Cook's Proving Ground tracks its path through real kitchen trials and field notes.
-            </p>
-          </div>
-
-          <div className="flex items-center space-x-2 w-full sm:w-auto">
-            <input
-              type="email"
-              placeholder="Enter your email"
-              className="bg-white border border-stone-300 text-xs rounded px-3 py-2 text-eats-black outline-none focus:border-eats-red w-full sm:w-56"
-            />
-            <button className="px-4 py-2 bg-eats-red hover:bg-eats-red-dark text-white font-semibold text-xs rounded uppercase tracking-wider transition shrink-0">
-              Subscribe
-            </button>
-          </div>
-        </section>
       </main>
 
-      {/* Proving Ground Editorial Footer */}
-      <footer className="border-t border-eats-border bg-white py-10 text-center text-xs text-eats-muted">
-        <div className="max-w-6xl mx-auto px-4 space-y-4">
-          <div className="text-lg font-serif font-bold text-eats-black tracking-tight">
+      {/* Footer */}
+      <footer className="border-t border-eats-border bg-white py-8 text-center text-xs text-eats-muted">
+        <div className="max-w-6xl mx-auto px-4 space-y-2">
+          <div className="text-base font-serif font-bold text-eats-black tracking-tight">
             COOK'S <span className="text-eats-red">PROVING GROUND</span>
           </div>
-          <p className="max-w-md mx-auto text-xs text-stone-500 font-serif leading-relaxed">
-            Ideas, kitchen prototypes, active trials, and proven baselines — put to the test with the AutoMise engine.
-          </p>
-          <div className="text-[11px] font-mono text-stone-400 pt-2 border-t border-stone-100">
-            © 2026 Cook's Proving Ground. Powered by AutoMise Engine.
+          <div className="text-[11px] font-mono text-stone-400">
+            {cookbookSubtitle || 'Personal Recipe Vault & Kitchen Notes'}
           </div>
         </div>
       </footer>

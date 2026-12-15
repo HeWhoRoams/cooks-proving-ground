@@ -11,12 +11,12 @@ source_files:
 # Southern Collard Greens with Bacon & Optional Smoked Stems
 
 ## Dish Overview
-Slow-braised tender collard greens in an unctuous smoked bacon potlikker, spiked with apple cider vinegar, sweet onion, and optional pecan-smoked stem dice for concentrated wood smoke.
+Slow-braised collard greens in a smoky bacon potlikker with apple cider vinegar, sweet onion, and optional pecan-smoked stems for extra smoke.
 
 ## Why This Recipe Works
-- Rendering bacon low and slow provides both smoky cooking fat and crispy pork garnish.
-- Smoking reserved collard stems transforms kitchen scraps into concentrated hickory-scented smoke bombs.
-- A measured splash of cider vinegar balances rich pork fat without over-acidifying the braise.
+- Rendering the bacon slowly builds smoky fat for the braise and crisp pieces to finish the greens.
+- Smoking the reserved collard stems turns tough scraps into deeply smoky seasoning for the pot.
+- A measured splash of apple cider vinegar cuts through the rich pork fat without turning the pot sour.
 
 ## Ingredient Table
 ### For the Greens

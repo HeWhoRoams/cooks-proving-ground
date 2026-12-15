@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { NotebookPen } from 'lucide-react';
 import VariantTabs from './components/VariantTabs';
 import ServingStepper from './components/ServingStepper';
 import UnitToggle from './components/UnitToggle';
@@ -12,6 +13,7 @@ import FieldNotesDrawer from './components/FieldNotesDrawer';
 import VaultStatusBar from './components/VaultStatusBar';
 import StatusBadge from './components/StatusBadge';
 import StatusControl from './components/StatusControl';
+import PrepSection from './components/PrepSection';
 import { getStatusMeta } from './components/recipeStatus';
 
 export default function App() {
@@ -39,6 +41,7 @@ export default function App() {
 
   const [checkedIngredients, setCheckedIngredients] = useState({});
   const [completedSteps, setCompletedSteps] = useState({});
+  const [completedPrep, setCompletedPrep] = useState({});
 
   const [isNotesOpen, setIsNotesOpen] = useState(false);
   const [noteTargetStep, setNoteTargetStep] = useState(null);
@@ -184,6 +187,7 @@ export default function App() {
           const saved = JSON.parse(localStorage.getItem(savedKey) || '{}');
           setCheckedIngredients(saved.checkedIngredients || {});
           setCompletedSteps(saved.completedSteps || {});
+          setCompletedPrep(saved.completedPrep || {});
           if (saved.activeCookStep != null) {
             setActiveCookStep(saved.activeCookStep);
           }
@@ -212,13 +216,13 @@ export default function App() {
   useEffect(() => {
     if (!selectedDishSlug || !activeVariant) return;
     const savedKey = `cook_state_${selectedDishSlug}_${activeVariant}`;
-    const payload = { checkedIngredients, completedSteps, servings, activeCookStep };
+    const payload = { checkedIngredients, completedSteps, completedPrep, servings, activeCookStep };
     try {
       localStorage.setItem(savedKey, JSON.stringify(payload));
     } catch {
       // Local storage may be unavailable in private browsing or restricted contexts.
     }
-  }, [selectedDishSlug, activeVariant, checkedIngredients, completedSteps, servings, activeCookStep]);
+  }, [selectedDishSlug, activeVariant, checkedIngredients, completedSteps, completedPrep, servings, activeCookStep]);
 
   const handleUpdateRecipeStatus = async (newStatus) => {
     if (!selectedDishSlug || updatingStatus) return;
@@ -271,6 +275,17 @@ export default function App() {
     }));
   };
 
+  const togglePrepItem = (itemId) => {
+    setCompletedPrep((prev) => ({
+      ...prev,
+      [itemId]: !prev[itemId],
+    }));
+  };
+
+  const resetPrepItems = () => {
+    setCompletedPrep({});
+  };
+
   const currentDish = dishes.find((d) => d.slug === selectedDishSlug);
   const availableVariants = currentDish?.available_variants || ['baseline'];
   const multiplier = recipe ? servings / (recipe.default_servings || 8) : 1.0;
@@ -285,7 +300,11 @@ export default function App() {
           onConfigure={handleConfigureVault}
           syncing={syncingVault}
         />
-        <HomePage dishes={dishes} onSelectDish={handleSelectDish} />
+        <HomePage
+          dishes={dishes}
+          onSelectDish={handleSelectDish}
+          cookbookSubtitle={vaultStatus?.cookbook_subtitle}
+        />
       </>
     );
   }
@@ -316,7 +335,7 @@ export default function App() {
               COOK'S <span className="text-eats-red">PROVING GROUND</span>
             </div>
             <div className="text-[10px] uppercase font-mono tracking-widest text-eats-muted">
-              Empirical Gastronomy &amp; Flavor Trials • Powered by AutoMise
+              {vaultStatus?.cookbook_subtitle || 'Personal Recipe Vault & Kitchen Notes'}
             </div>
           </div>
 
@@ -355,7 +374,8 @@ export default function App() {
               className="px-3 py-1.5 sm:py-2 rounded bg-[#111111] hover:bg-[#c8102e] text-white font-semibold text-xs tracking-wider uppercase transition shadow-xs flex items-center space-x-1.5 cursor-pointer"
               title="Open Field Notebook"
             >
-              <span>📝 Notes</span>
+              <NotebookPen size={13} aria-hidden="true" />
+              <span>Notes</span>
               {noteCount > 0 && (
                 <span className="bg-[#c8102e] text-white text-[10px] px-1.5 py-0.5 rounded-full font-mono font-bold">
                   {noteCount}
@@ -574,7 +594,8 @@ export default function App() {
                                 className="text-[11px] font-mono font-medium text-stone-400 hover:text-eats-red flex items-center space-x-1 transition cursor-pointer"
                                 title={`Log field note for Step ${step.step_number}`}
                               >
-                                <span>📝 Note Step {step.step_number}</span>
+                                <NotebookPen size={11} aria-hidden="true" />
+                                <span>Note Step {step.step_number}</span>
                               </button>
 
                               {step.duration_minutes && (
@@ -620,6 +641,16 @@ export default function App() {
               )}
               <MacroCard macros={recipe.macros} servings={servings} />
             </div>
+
+            {/* Optional Ahead-of-Time Prep Section */}
+            <PrepSection
+              prepGroups={recipe.prep_groups}
+              completedPrep={completedPrep}
+              onTogglePrep={togglePrepItem}
+              onResetPrep={resetPrepItems}
+              multiplier={multiplier}
+              unitPreference={unitPreference}
+            />
           </article>
         )}
       </main>
@@ -642,14 +673,14 @@ export default function App() {
         />
       )}
 
-      {/* Editorial Footer */}
+      {/* Footer */}
       <footer className="border-t border-eats-border bg-white py-8 text-center text-xs text-eats-muted">
-        <div className="max-w-5xl mx-auto px-4 space-y-2">
+        <div className="max-w-5xl mx-auto px-4 space-y-1.5">
           <div className="text-sm font-serif font-bold text-eats-black tracking-tight cursor-pointer" onClick={() => handleSelectDish('')}>
             COOK'S <span className="text-eats-red">PROVING GROUND</span>
           </div>
-          <p className="max-w-md mx-auto text-[12px] text-stone-500 font-serif leading-relaxed">
-            Ideas, kitchen prototypes, active trials, and proven baselines — developed and vetted with the AutoMise engine.
+          <p className="text-[11px] font-mono text-stone-400">
+            {vaultStatus?.cookbook_subtitle || 'Personal Recipe Vault & Kitchen Notes'}
           </p>
         </div>
       </footer>
@@ -664,7 +695,7 @@ export default function App() {
           className="fixed bottom-6 right-6 z-40 bg-[#111111] hover:bg-[#c8102e] text-white px-4 py-3 rounded-full shadow-2xl flex items-center space-x-2 border border-stone-700 transition cursor-pointer active:scale-95"
           title="Open Field Notebook"
         >
-          <span className="text-base">📝</span>
+          <NotebookPen size={15} aria-hidden="true" />
           <span className="text-xs font-serif font-bold uppercase tracking-wider hidden sm:inline">
             Field Notes
           </span>

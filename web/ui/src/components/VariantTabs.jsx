@@ -15,9 +15,9 @@ const VARIANT_METADATA = {
     badgeColor: 'bg-amber-50 text-amber-800 border-amber-200',
   },
   marriage: {
-    title: 'Elevated',
-    subtitle: 'Dinner Party Edition',
-    badge: 'Centerpiece',
+    title: 'Dinner Party',
+    subtitle: 'Special Occasion',
+    badge: 'Dinner Party',
     badgeColor: 'bg-purple-50 text-purple-800 border-purple-200',
   },
   keto: {

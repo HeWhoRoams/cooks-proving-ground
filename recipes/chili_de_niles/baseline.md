@@ -11,13 +11,13 @@ source_files:
 # Chili de Niles
 
 ## Dish Overview
-A definitive Texas-meets-Oaxaca chili built on culinary precision. Features hand-chopped, double-seared beef short ribs, a complex toasted purée of four Mexican chile varieties, and a deep umami foundation of unsweetened dark chocolate, freshly ground coffee, oil-packed anchovies, soy sauce, and Marmite. Serves 8 to 10.
+A Texas-meets-Oaxaca chili made with hand-chopped, double-seared beef short ribs, a toasted purée of four dried Mexican chiles, and a savory base of unsweetened dark chocolate, espresso-ground coffee, oil-packed anchovies, soy sauce, and Marmite. Serves 8 to 10.
 
 ## Why This Recipe Works
-- Brining dried kidney beans in a 1.5% salt solution replaces calcium and magnesium in the skins with sodium, ensuring uniform tenderness without blowout during the long braise.
-- A double-sear technique—first hard-searing whole bone-in ribs to build fond, then re-searing hand-chopped cubes in rendered fat—maximizes Maillard flavor compounds.
-- Layering five synergistic umami boosters (anchovies, soy sauce, Marmite, tomato paste, and dark chocolate) exponentially magnifies savory depth.
-- Deglazing with high-proof spirits (bourbon or vodka) dissolves alcohol-soluble aromatic compounds in the chiles and tomatoes that water and broth cannot extract.
+- Brining dried kidney beans in a 1.5% salt solution softens the skins so they cook evenly without splitting during the long braise.
+- Double-searing the beef, first as whole bone-in ribs to build fond and again as hand-chopped cubes in rendered fat, adds deep browned flavor without drying out the meat.
+- Layering anchovies, soy sauce, Marmite, tomato paste, and dark chocolate deepens the beefy flavor without making any single ingredient stand out.
+- Deglazing with bourbon or vodka pulls alcohol-soluble flavors from the chiles and tomatoes that broth alone leaves behind.
 
 ## Ingredient Table
 
@@ -92,9 +92,9 @@ A definitive Texas-meets-Oaxaca chili built on culinary precision. Features hand
 
 ## Chef's Notes
 - The Double-Sear Advantage: Searing whole bone-in short ribs over scorching heat develops aggressive Maillard fond on the exterior without drying out the interior meat. Slicing the beef raw before searing would steam in its own moisture; slicing after the primary sear allows you to cube the beef and give it a rapid secondary sear in rendered fat, maximizing surface browning.
-- The Umami Quintet: Anchovies, Marmite, soy sauce, dark chocolate, and espresso ground coffee act as chemical force multipliers. Anchovies contribute inosinate; soy sauce, Marmite, and tomato paste provide free glutamate; chocolate and coffee contribute roasted polyphenols and pyrazines. In combination, they create a savory depth that tastes profoundly beefy without any individual ingredient asserting itself.
-- Why Brine Kidney Beans: Soaking beans in salted water (1.5% salt solution) allows sodium ions to exchange with calcium and magnesium in the pectin chains of the bean skins. This softens the cell walls, allowing the beans to cook uniformly tender without bursting or blowing out their skins during hours of gentle simmering.
-- The Tableside Trinity: Heavy braises require high-contrast garnishes. Rich Mexican crema buffers chile capsaicin, cotija cheese provides salty lactic crunch, and lime-macerated quick-pickled red onions provide cold acetic acidity that cuts straight through the rendered short rib fat.
+- Savory Layering: Anchovies, Marmite, soy sauce, dark chocolate, and finely ground coffee deepen the beefy flavor without any single ingredient tasting distinct on its own.
+- Why Brine Kidney Beans: Soaking dried beans in a 1.5% salt solution softens the skins so they cook evenly without splitting during a long simmer.
+- Garnish Contrast: Rich crema softens the chile heat, cotija adds salt, and lime-pickled red onions cut through the rendered short rib fat.
 
 ## Timing Chart
 | Phase | Duration (min) |

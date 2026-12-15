@@ -11,13 +11,13 @@ source_files:
 # Supreme Meatloaf
 
 ## Dish Overview
-A food-science engineered meatloaf utilizing a hydrated gelatin and buttermilk panade, hard-seared mushroom umami paste, 50/50 pork and beef chuck, Alpine Gruyère, and a triple-lacquered cider-bourbon fish sauce glaze.
+A juicy 50/50 pork and beef chuck meatloaf bound with a gelatin and buttermilk panade, sautéed cremini mushrooms, Gruyère cheese, and a tangy cider-vinegar glaze.
 
 ## Why This Recipe Works
-- A gelatin-infused buttermilk panade binds meat fibers, retaining moisture without greasy weeping.
-- Hard-searing mushrooms before adding vegetables develops rich Maillard flavor compounds.
-- Gruyère provides nutty richness without melting into oily pockets like standard cheddar.
-- Triple-baking the glaze at 500°F caramelizes sugars and vinegar into a shiny, clinging mahogany shell.
+- A gelatin and buttermilk panade holds moisture inside the meatloaf so it stays juicy without leaking grease.
+- Browning the mushrooms hard before adding the other vegetables builds deep savory flavor.
+- Gruyère melts smoothly into the meat without forming oily pockets.
+- Brushing on the glaze in three coats at 500°F bakes it into a sticky, caramelized crust.
 
 ## Ingredient Table
 ### For the Gelatin Panade
@@ -106,6 +106,6 @@ A food-science engineered meatloaf utilizing a hydrated gelatin and buttermilk p
 - Serving size (g): 250 g
 
 ## Chef's Notes & Kitchen Science
-- The Gelatin-Buttermilk Panade: Rather than relying on simple breadcrumbs, gelatin blooming in stock and buttermilk creates a collagen-rich gel network that holds juices inside the meat crumb during high heat.
-- Glutamate Synergy: Anchovy, Marmite, cremini mushrooms, and soy sauce provide massive glutamic and inosinic acid synergy, exponentially boosting beef savoriness without fishy taste.
+- Gelatin-Buttermilk Panade: Blooming gelatin in stock and buttermilk with torn bread holds juices inside the meatloaf while it bakes.
+- Savory Base: Anchovies, Marmite, browned cremini mushrooms, and soy sauce deepen the beef and pork flavor without tasting fishy.
 

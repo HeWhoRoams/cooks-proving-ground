@@ -11,12 +11,12 @@ source_files:
 # Crispy Vietnamese Brussels Sprouts
 
 ## Dish Overview
-Shattering crisp deep-fried Brussels sprouts tossed in a sweet, savory, and tangy coconut-lime nước chấm, crowned with crushed roasted peanuts and crispy chicharrones.
+Crisp deep-fried Brussels sprouts tossed in a sweet, savory, tangy coconut-lime nước chấm and topped with crushed roasted peanuts and pork rinds.
 
 ## Why This Recipe Works
-- Deep-frying produces shattering crisp leaves that cannot be achieved by standard steaming or gentle roasting.
-- An unheated coconut-lime emulsion preserves bright citric punch and sharp jalapeño heat.
-- A dual garnish of smashed peanuts and pork rinds delivers deep multidimensional crunch.
+- Deep-frying crisps the outer leaves in a way steaming or gentle roasting cannot match.
+- Keeping the coconut-lime dressing unheated preserves fresh lime brightness and raw jalapeño bite.
+- Crushed peanuts and pork rinds folded in right before serving add crunch.
 
 ## Ingredient Table
 ### For the Sprouts
@@ -83,6 +83,6 @@ Shattering crisp deep-fried Brussels sprouts tossed in a sweet, savory, and tang
 - Serving size (g): 180 g
 
 ## Chef's Notes & Kitchen Science
-- Vegetal Sponge Principle: Deep-frying flashes internal moisture out of the sprout leaves, creating dry, hollow micro-chambers that suction up the coconut-lime sauce like a sponge upon contact.
-- Chicharrón Crunch Shield: Folding in crushed pork rinds and peanuts at the very last second before plating guarantees explosive crunch without sogginess.
+- Soaking Up the Sauce: Deep-frying drives moisture out of the outer leaves so they crisp up and soak in the coconut-lime dressing when tossed hot.
+- Add Crunch Last: Fold in the crushed pork rinds and peanuts right before serving so they stay crisp.
 

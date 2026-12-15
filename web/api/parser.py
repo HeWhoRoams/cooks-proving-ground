@@ -10,11 +10,14 @@ from web.api.models import (
     IngredientItem,
     IngredientSection,
     MacroProfile,
+    PrepGroup,
+    PrepItem,
     ProcedureStep,
     QuantityToken,
     RecipeStatus,
     VariantRecipe,
 )
+from web.api.prep_engine import build_prep_groups
 
 CANONICAL_RECIPE_STATUSES = ("idea", "prototype", "testing", "proven")
 
@@ -337,6 +340,63 @@ def categorize_ingredient(name: str) -> str:
     return "Main Ingredients"
 
 
+def _infer_prep_category(group_title: str) -> str:
+    low = group_title.lower()
+    if any(w in low for w in ("knife", "cut", "chop", "slice", "grate")):
+        return "knife_work"
+    if any(w in low for w in ("measure", "stage", "portion", "spice", "sauce", "liquid")):
+        return "measure_stage"
+    if any(w in low for w in ("setup", "advance", "ahead", "equipment", "preheat")):
+        return "setup"
+    return "prep"
+
+
+def parse_prep_section(section_text: str) -> List[PrepGroup]:
+    """Parses an explicit ## Prep Markdown section (with optional ### subsections) into PrepGroup list."""
+    groups_map: Dict[str, List[str]] = {}
+    current_title = "Ahead-of-Time Prep"
+
+    for raw_line in section_text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if line.startswith("###"):
+            current_title = line.lstrip("#").strip() or "Ahead-of-Time Prep"
+            continue
+        if line.startswith(("-", "*", "+")):
+            item_text = line.lstrip("-*+ ").strip()
+        else:
+            num_m = re.match(r"^\d+[\.\)]\s+(.*)$", line)
+            item_text = num_m.group(1).strip() if num_m else ""
+        if item_text:
+            groups_map.setdefault(current_title, []).append(item_text)
+
+    groups: List[PrepGroup] = []
+    for g_idx, (title, raw_items) in enumerate(groups_map.items()):
+        slug_id = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_") or f"prep_{g_idx}"
+        category = _infer_prep_category(title)
+        items: List[PrepItem] = []
+        for i_idx, text in enumerate(raw_items):
+            tokens, _ = tokenize_step_text(text)
+            items.append(
+                PrepItem(
+                    id=f"{slug_id}-{i_idx}",
+                    text=text,
+                    tokens=tokens,
+                    category=category,
+                    optional=True,
+                )
+            )
+        groups.append(
+            PrepGroup(
+                id=slug_id,
+                title=title,
+                items=items,
+            )
+        )
+    return groups
+
+
 def parse_recipe_markdown(
     dish_slug: str,
     variant_name: str,
@@ -470,10 +530,13 @@ def parse_recipe_markdown(
                 if l_str:
                     chefs_notes.append(l_str)
 
-    # Mise en place / Prep
+    # Mise en place / Before You Begin (explicitly excluding dedicated ## Prep sections)
     mise_en_place = []
+    explicit_prep_text = ""
     for k in sections.keys():
-        if "mise" in k or "before you begin" in k or "prep" in k:
+        if k in ("prep", "make-ahead prep", "prep ahead", "ahead-of-time prep", "optional prep") or k.startswith("prep "):
+            explicit_prep_text += "\n" + sections[k]
+        elif "mise" in k or "before you begin" in k:
             for l in sections[k].splitlines():
                 l_str = l.strip().lstrip("-*+ ").strip()
                 if l_str:
@@ -524,6 +587,18 @@ def parse_recipe_markdown(
     if macro_key:
         macros = parse_macro_block(sections[macro_key])
 
+    # Prep groups (authored ## Prep section wins; deterministic extractor fills in otherwise)
+    prep_groups: List[PrepGroup] = []
+    prep_source = "none"
+    if explicit_prep_text.strip():
+        prep_groups = parse_prep_section(explicit_prep_text)
+        if prep_groups:
+            prep_source = "authored"
+    if not prep_groups:
+        prep_groups = build_prep_groups(ingredients, procedure, tokenize_step_text)
+        if prep_groups:
+            prep_source = "generated"
+
     return VariantRecipe(
         dish_slug=dish_slug,
         variant_name=variant_name,
@@ -537,6 +612,8 @@ def parse_recipe_markdown(
         ingredient_sections=ingredient_sections,
         ingredients=ingredients,
         mise_en_place=mise_en_place,
+        prep_groups=prep_groups,
+        prep_source=prep_source,
         procedure=procedure,
         timing=timing,
         chefs_notes=chefs_notes,

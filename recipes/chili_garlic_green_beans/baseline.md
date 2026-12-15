@@ -68,6 +68,6 @@ A high-heat blistered green bean technique using steam-searing to cook the inter
 - Serving size (g): 170 g
 
 ## Chef's Notes & Kitchen Science
-- The Steam-Sear Breakthrough: High heat chars the exterior cellular walls to build Maillard flavor, while a rapid injection of stock under a tight lid traps steam that cooks the dense interior to crisp-tender perfection in under 3 minutes.
-- Warm Spice Emulsion: Allspice, five-spice, and nutmeg bloom immediately in the foaming hot butter, tempering the raw acidity of fermented chili paste with deep roasted aromatics.
+- Blister Then Steam: High heat blisters the outside of the beans first, then a quick splash of stock under a tight lid steams the centers tender-crisp in under 3 minutes.
+- Blooming Warm Spices: Allspice, five-spice, and nutmeg bloom quickly in foaming butter and round out the sharp tang of the chili-garlic paste.
 

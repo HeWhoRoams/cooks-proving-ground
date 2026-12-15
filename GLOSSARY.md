@@ -52,6 +52,10 @@ _Avoid_: Nutrition facts, dietary stats, calorie count
 The cumulative macronutrient totals for the entire prepared recipe, scaling linearly with the selected serving count.
 _Avoid_: Total dish calories, pot nutrition, gross macros
 
+**Prep Section** *(Make-Ahead Prep)*:
+The optional, portion-scaled ahead-of-time checklist rendered at the bottom of a recipe (`Knife Work & Cutting`, `Measure & Stage`, `Advance Setup`), parsed from an explicit `## Prep` Markdown section when authored or deterministically derived from the active variant's ingredients and procedure. Distinct from `Before You Begin`, which holds critical technique or safety prerequisites.
+_Avoid_: Required pre-steps, static prep notes
+
 **Cook State**:
 The transient, client-side persisted state of an active cooking session (checked ingredients, active procedural step, active timers, selected serving count).
 _Avoid_: Session cache, user progress, temporary cookies

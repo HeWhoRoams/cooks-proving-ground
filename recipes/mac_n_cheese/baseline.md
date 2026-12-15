@@ -11,12 +11,12 @@ source_files:
 # Single-Pot 3-Ingredient Mac and Cheese
 
 ## Dish Overview
-The quintessential 15-minute macaroni and cheese that harnesses sodium citrate and starch-saturated pasta water to form an ultra-glossy, break-free emulsion of sharp aged cheddar without making a floury roux.
+A 15-minute single-pot mac and cheese using sodium citrate and starchy pasta water to keep sharp aged cheddar smooth and glossy without making a flour roux.
 
 ## Why This Recipe Works
-- Sodium citrate alters casein protein polarity, preventing sharp cheddar from separating into oil and rubbery curds.
-- Blooming mustard powder and smoked paprika in foaming butter releases fat-soluble flavor compounds before milk is added.
-- Starchy pasta cooking water provides natural amylase bonds that help the cheese sauce cling tightly to noodles.
+- Sodium citrate keeps sharp aged cheddar from breaking into grease and grainy curds when melted.
+- Blooming mustard powder and smoked paprika in foaming butter wakes up their flavor before the milk goes in.
+- Reserved starchy pasta water helps the cheese sauce cling to the noodles.
 
 ## Ingredient Table
 ### For the Pasta Base
@@ -80,6 +80,6 @@ The quintessential 15-minute macaroni and cheese that harnesses sodium citrate a
 - Serving size (g): 280 g
 
 ## Chef's Notes & Kitchen Science
-- The Sodium Citrate Mechanism: Aged cheddar has undergone protein proteolysis, making it prone to breaking into oily grease and grainy curd when heated. Sodium citrate acts as an ion-exchange emulsifier, replacing calcium ions in cheese casein micelles with sodium so proteins untangle and trap fat and water in a silky emulsion.
-- American Cheese as Safety Net: A single slice of American cheese contains natural sodium citrate and sodium phosphate, reinforcing the emulsion for zero-fail stability.
+- Why Sodium Citrate Works: Aged cheddar normally splits into oil and grainy curds when heated. Sodium citrate binds the calcium in the cheese proteins so the fat and liquid stay blended in a smooth sauce.
+- American Cheese Backup: One slice of American cheese adds extra emulsifying salts, making the sauce even harder to break.
 

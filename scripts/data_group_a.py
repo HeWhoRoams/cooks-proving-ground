@@ -171,7 +171,7 @@ GROUP_A: Dict[str, DishDefinition] = {
     "crab_bisque": DishDefinition(
         slug="crab_bisque",
         title="Velvety Coastal Crab Bisque",
-        overview="A hyper-emulsified crustacean soup utilizing deep aromatic blooming in salted butter, a delicate dry sherry reduction, sharp cheddar, heavy cream, and sweet jumbo lump crab meat.",
+        overview="A smooth, rich crab bisque built on butter-sweated shallots and celery, dry sherry, sharp cheddar, heavy cream, and sweet jumbo lump crab meat.",
         yields="Serves 4 to 6",
         servings=5,
         prep_time="20 mins",
@@ -351,7 +351,7 @@ GROUP_A: Dict[str, DishDefinition] = {
     "cream_of_broccoli_soup": DishDefinition(
         slug="cream_of_broccoli_soup",
         title="Cream of Broccoli Soup",
-        overview="A modern deconstruction of cream of broccoli soup built to preserve vibrant chlorophyll green and fresh broccoli sweetness rather than sulfurous heaviness, using a bright floret-blanch base, bloomed gelatin, and finished with toasted almond dust.",
+        overview="A bright cream of broccoli soup cooked briefly so it stays green and sweet instead of turning muddy and sulfurous, thickened with bloomed gelatin and topped with coarse toasted almonds.",
         yields="Serves 4",
         servings=4,
         prep_time="15 mins",
