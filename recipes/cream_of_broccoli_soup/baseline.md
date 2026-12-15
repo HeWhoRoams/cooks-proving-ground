@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/cream_of_broccoli_soup/original.md
   - .livingkitchen/cream_of_broccoli_soup/flavor_profile.md

@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     2 | Subtle note from natural dairy lactose. |
-| Tang   |     4 | Driven by pungent mustard seed and cultured dairy lactic tang. |
-| Bitter |     1 | Driven by phenolic hardwood smoke & toasted spices, toasted whole spice aromatics, and low-and-slow hardwood smoke. |
-| Savory |     9 | Driven by emulsified savory melting cheeses, aged salted cheeses, and rich browned & emulsified butter. |
-| Umami  |     9 | Driven by savory nutritional yeast flakes and aged cheese caseins & free glutamates. |
-| Heat   |     2 | Driven by warm smoked Spanish paprika, allyl isothiocyanate mustard bite, and freshly cracked black pepper piperine. |
+| Sweet  |     1 | Light touch from dairy sweetness. |
+| Tang   |     2 | Light touch from mustard powder and cultured cheese tang. |
+| Bitter |     0 | Virtually no bitterness. |
+| Savory |     5 | Salted melting cheeses and butter. |
+| Umami  |     6 | Nutritional yeast and aged cheeses. |
+| Heat   |     2 | Light touch from smoked paprika, mild mustard warmth, and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Al dente pasta coated in a glossy, sodium-citrate-emulsified sharp cheddar sauce
+- Primary Texture: Al dente pasta coated in a glossy, smooth sharp cheddar sauce.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, browned butter & roasted pan fond, sharp vinegar lift.
+- Aromatic Backbone: Sharp melted cheese.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [2,4,1,9,9,2]`
+- `[sweet, sour, bitter, salty, umami, heat] = [1,2,0,5,6,2]`

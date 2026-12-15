@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     7 | Driven by blistered sweet corn kernels, sweet caramelized alliums, and glossy glaze reduction. |
-| Tang   |     6 | Driven by freshly squeezed lime juice, cultured crema & sour cream, and cultured dairy lactic tang. |
-| Bitter |     2 | Driven by fresh herbaceous chlorophyll notes, toasted dried chile tannins, and phenolic hardwood smoke & toasted spices. |
-| Savory |     8 | Driven by aged salted cheeses, fermented white miso paste, and rich browned & emulsified butter. |
-| Umami  |     9 | Driven by aged white miso paste, aged cheese caseins & free glutamates, and emulsified egg yolk phospholipids. |
-| Heat   |     4 | Driven by earthy toasted ancho & pasilla chiles and warm smoked Spanish paprika. |
+| Sweet  |     4 | Sweet corn and caramelized onions. |
+| Tang   |     7 | Fresh lime juice, crema or sour cream, and creamy mayonnaise. |
+| Bitter |     1 | Light touch from high-heat charring and fresh herbs. |
+| Savory |     6 | White miso paste, butter, and kosher salt. |
+| Umami  |     6 | White miso paste, aged cheeses, and mayonnaise. |
+| Heat   |     1 | Light touch from mild dried chiles. |
 
 ## Texture Goals
-- Primary Texture: Poppy, blistered sweet corn kernels tossed in a creamy miso-butter and cotija coating
+- Primary Texture: Juicy blistered sweet corn kernels tossed in a creamy miso-butter and cotija dressing.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, toasted chiles, caramelized alliums.
+- Aromatic Backbone: Warm chiles, bright citrus and aromatics, sautéed onion.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [7,6,2,8,9,4]`
+- `[sweet, sour, bitter, salty, umami, heat] = [4,7,1,6,6,1]`

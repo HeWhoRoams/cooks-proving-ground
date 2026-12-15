@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/chili_garlic_green_beans/original.md
   - .livingkitchen/chili_garlic_green_beans/flavor_profile.md

@@ -1,4 +1,5 @@
 import os
+import re
 from typing import List, Optional
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,16 +9,26 @@ from web.api.models import (
     ConfigureVaultRequest,
     DishSummary,
     FlavorProfile,
+    RecipeStatus,
     VariantRecipe,
     CreateFieldNoteRequest,
     FieldNoteEntry,
     FieldNotesResponse,
+    UpdateRecipeStatusRequest,
+    UpdateRecipeStatusResponse,
     VaultStatus,
     VaultSyncResult,
     RecipeInsightsResponse,
 )
 from web.api.notes import get_field_notes, append_field_note
-from web.api.parser import list_dishes, parse_flavor_profile, parse_recipe_markdown
+from web.api.parser import (
+    list_dishes,
+    parse_flavor_profile,
+    parse_recipe_markdown,
+    read_recipe_frontmatter,
+    resolve_recipe_status,
+    update_recipe_status_frontmatter,
+)
 from web.api.flavor_engine import enrich_flavor_profile
 from web.api.insights import load_recipe_insights
 from web.api.vault import vault
@@ -65,10 +76,55 @@ def configure_vault_source(req: ConfigureVaultRequest):
     return vault.configure(req)
 
 
+_SAFE_SLUG_RE = re.compile(r"^[a-zA-Z0-9_-]+$")
+
+
+def _validate_identifier(value: str, label: str) -> str:
+    if not value or not _SAFE_SLUG_RE.match(value):
+        raise HTTPException(status_code=400, detail=f"Invalid {label}: '{value}'")
+    return value
+
+
 @app.get("/api/dishes", response_model=List[DishSummary])
-def get_all_dishes():
+def get_all_dishes(status: Optional[RecipeStatus] = None):
     recipes_dir, lk_dir = _active_dirs()
-    return list_dishes(recipes_dir=recipes_dir, livingkitchen_dir=lk_dir)
+    dishes = list_dishes(recipes_dir=recipes_dir, livingkitchen_dir=lk_dir)
+    if status is not None:
+        dishes = [d for d in dishes if d.status == status]
+    return dishes
+
+
+@app.patch("/api/dishes/{dish_slug}/status", response_model=UpdateRecipeStatusResponse)
+def update_dish_status(dish_slug: str, req: UpdateRecipeStatusRequest):
+    _validate_identifier(dish_slug, "dish slug")
+    _validate_identifier(req.variant, "variant")
+    if req.variant in ("original", "field_notes"):
+        raise HTTPException(
+            status_code=400,
+            detail=f"Cannot modify status on protected file '{req.variant}.md'",
+        )
+
+    recipes_dir, _ = _active_dirs()
+    recipe_path = os.path.join(recipes_dir, dish_slug, f"{req.variant}.md")
+    if not os.path.isfile(recipe_path):
+        raise HTTPException(
+            status_code=404,
+            detail=f"Variant '{req.variant}' not found for dish '{dish_slug}'",
+        )
+
+    try:
+        updated_status = update_recipe_status_frontmatter(recipe_path, req.status)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error updating recipe status: {str(e)}")
+
+    return UpdateRecipeStatusResponse(
+        dish_slug=dish_slug,
+        variant=req.variant,
+        status=updated_status,
+        updated_file=f"recipes/{dish_slug}/{req.variant}.md",
+    )
 
 
 @app.get("/api/dishes/{dish_slug}")
@@ -101,8 +157,20 @@ def get_recipe_variant(dish_slug: str, variant_name: str):
             detail=f"Variant '{variant_name}' not found for dish '{dish_slug}'",
         )
 
+    fallback_status: RecipeStatus = "proven"
+    if variant_name != "baseline":
+        baseline_path = os.path.join(recipes_dir, dish_slug, "baseline.md")
+        if os.path.exists(baseline_path):
+            baseline_fm = read_recipe_frontmatter(baseline_path)
+            fallback_status = resolve_recipe_status(baseline_fm, default_status="proven")
+
     try:
-        return parse_recipe_markdown(dish_slug, variant_name, recipe_path)
+        return parse_recipe_markdown(
+            dish_slug,
+            variant_name,
+            recipe_path,
+            fallback_status=fallback_status,
+        )
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Error parsing recipe: {str(e)}")
 

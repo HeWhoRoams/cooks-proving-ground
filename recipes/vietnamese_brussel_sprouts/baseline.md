@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/vietnamese_brussel_sprouts/original.md
   - .livingkitchen/vietnamese_brussel_sprouts/flavor_profile.md

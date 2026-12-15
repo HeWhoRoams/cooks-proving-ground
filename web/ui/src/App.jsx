@@ -10,6 +10,9 @@ import CookMode from './components/CookMode';
 import HomePage from './components/HomePage';
 import FieldNotesDrawer from './components/FieldNotesDrawer';
 import VaultStatusBar from './components/VaultStatusBar';
+import StatusBadge from './components/StatusBadge';
+import StatusControl from './components/StatusControl';
+import { getStatusMeta } from './components/recipeStatus';
 
 export default function App() {
   const [dishes, setDishes] = useState([]);
@@ -43,6 +46,8 @@ export default function App() {
 
   const [vaultStatus, setVaultStatus] = useState(null);
   const [syncingVault, setSyncingVault] = useState(false);
+  const [updatingStatus, setUpdatingStatus] = useState(false);
+  const [statusError, setStatusError] = useState(null);
 
   const refreshVaultAndDishes = () => {
     fetch('/api/vault/status')
@@ -140,6 +145,7 @@ export default function App() {
   const handleSelectDish = (slug) => {
     setLoading(Boolean(slug));
     setError(null);
+    setStatusError(null);
     setSelectedDishSlug(slug);
     setActiveVariant('baseline');
     if (slug) {
@@ -213,6 +219,43 @@ export default function App() {
       // Local storage may be unavailable in private browsing or restricted contexts.
     }
   }, [selectedDishSlug, activeVariant, checkedIngredients, completedSteps, servings, activeCookStep]);
+
+  const handleUpdateRecipeStatus = async (newStatus) => {
+    if (!selectedDishSlug || updatingStatus) return;
+    setUpdatingStatus(true);
+    setStatusError(null);
+    try {
+      const res = await fetch(`/api/dishes/${encodeURIComponent(selectedDishSlug)}/status`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ status: newStatus, variant: activeVariant }),
+      });
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.detail || `HTTP ${res.status}`);
+      }
+      const data = await res.json();
+      setRecipe((prev) => (prev ? { ...prev, status: data.status } : prev));
+      setDishes((prev) =>
+        prev.map((d) => {
+          if (d.slug !== selectedDishSlug) return d;
+          const nextVariantStatuses = {
+            ...(d.variant_statuses || {}),
+            [activeVariant]: data.status,
+          };
+          return {
+            ...d,
+            status: activeVariant === 'baseline' ? data.status : d.status,
+            variant_statuses: nextVariantStatuses,
+          };
+        })
+      );
+    } catch (err) {
+      setStatusError(err.message);
+    } finally {
+      setUpdatingStatus(false);
+    }
+  };
 
   const toggleIngredient = (idx) => {
     setCheckedIngredients((prev) => ({
@@ -296,7 +339,9 @@ export default function App() {
               >
                 {dishes.map((d) => (
                   <option key={d.slug} value={d.slug}>
-                    {d.title}
+                    {d.status && d.status !== 'proven'
+                      ? `${d.title} [${getStatusMeta(d.status).shortTag}]`
+                      : d.title}
                   </option>
                 ))}
               </select>
@@ -333,9 +378,11 @@ export default function App() {
       <VariantTabs
         availableVariants={availableVariants}
         activeVariant={activeVariant}
+        variantStatuses={currentDish?.variant_statuses}
         onSelectVariant={(v) => {
           setLoading(true);
           setError(null);
+          setStatusError(null);
           setActiveVariant(v);
         }}
       />
@@ -365,14 +412,11 @@ export default function App() {
                 <span className="text-eats-black font-semibold">{currentDish?.title}</span>
               </div>
 
-              <h1 className="text-3xl sm:text-5xl font-serif font-bold text-eats-black tracking-tight leading-tight">
-                {recipe.title}
-              </h1>
-
-              <div className="flex flex-wrap items-center gap-x-4 text-xs text-eats-muted pt-1">
-                <span>By <strong className="text-eats-black">Cook's Proving Ground</strong></span>
-                <span>•</span>
-                <span>Compiled &amp; Calibrated by AutoMise</span>
+              <div className="flex flex-wrap items-center gap-3">
+                <h1 className="text-3xl sm:text-5xl font-serif font-bold text-eats-black tracking-tight leading-tight">
+                  {recipe.title}
+                </h1>
+                <StatusBadge status={recipe.status} />
               </div>
 
               {recipe.overview && (
@@ -381,6 +425,15 @@ export default function App() {
                 </p>
               )}
             </div>
+
+            {/* Proving Ground Lifecycle Control & Untested Banner */}
+            <StatusControl
+              status={recipe.status}
+              variant={activeVariant}
+              updating={updatingStatus}
+              error={statusError}
+              onChangeStatus={handleUpdateRecipeStatus}
+            />
 
             {/* Why This Recipe Works (Classic Serious Eats Feature) */}
             {recipe.why_it_works && recipe.why_it_works.length > 0 && (
@@ -558,7 +611,13 @@ export default function App() {
 
             {/* Bottom Row: The Flavor Profile & Nutrition Facts */}
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-6 border-t border-eats-border">
-              {flavorProfile && <FlavorRadar profile={flavorProfile} variant={activeVariant} />}
+              {flavorProfile && (
+                <FlavorRadar
+                  profile={flavorProfile}
+                  variant={activeVariant}
+                  status={recipe.status}
+                />
+              )}
               <MacroCard macros={recipe.macros} servings={servings} />
             </div>
           </article>
@@ -590,7 +649,7 @@ export default function App() {
             COOK'S <span className="text-eats-red">PROVING GROUND</span>
           </div>
           <p className="max-w-md mx-auto text-[12px] text-stone-500 font-serif leading-relaxed">
-            Empirical recipes and culinary field trials, tested and calibrated with the AutoMise engine.
+            Ideas, kitchen prototypes, active trials, and proven baselines — developed and vetted with the AutoMise engine.
           </p>
         </div>
       </footer>

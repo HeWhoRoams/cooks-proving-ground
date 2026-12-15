@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Modern Empirical
-- Occasion: Dinner
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     3 | Driven by natural carrot sugars. |
-| Tang   |     4 | Driven by sharp apple cider vinegar. |
-| Bitter |     5 | Driven by crisp raw cruciferous cabbage, aromatic bitter celery seed, and toasted whole spice aromatics. |
-| Savory |     5 | Driven by layered Diamond Crystal kosher salt. |
-| Umami  |     4 | Driven by emulsified egg yolk phospholipids. |
-| Heat   |     2 | Subtle note from freshly cracked black pepper piperine. |
+| Sweet  |     4 | Granulated sugar and shredded carrots. |
+| Tang   |     5 | Apple cider vinegar and creamy mayonnaise. |
+| Bitter |     2 | Light touch from crisp raw cabbage and celery seed. |
+| Savory |     3 | Mayonnaise and kosher salt. |
+| Umami  |     1 | Light touch from mayonnaise. |
+| Heat   |     1 | Light touch from black pepper. |
 
 ## Texture Goals
-- Primary Texture: Crisp, moisture-purged shredded cabbage coated in a creamy, clinging dressing
+- Primary Texture: Crisp, drained shredded cabbage coated in a creamy, clinging dressing.
 
 ## Aroma Cues
-- Aromatic Backbone: Bloomed warm spices, sharp vinegar lift.
+- Aromatic Backbone: Tangy vinegar, crisp fresh cabbage, warm spices.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [3,4,5,5,4,2]`
+- `[sweet, sour, bitter, salty, umami, heat] = [4,5,2,3,1,1]`

@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     3 | Driven by caramelized brown sugar, sweet caramelized alliums, and glossy glaze reduction. |
-| Tang   |     6 | Driven by sharp apple cider vinegar and acid pan deglazing. |
-| Bitter |     3 | Driven by earthy brassica collard greens, phenolic hardwood smoke & toasted spices, and toasted whole spice aromatics. |
-| Savory |     9 | Driven by rendered smoked bacon & cured pork, savory roasted poultry, and rich browned & emulsified butter. |
-| Umami  |     9 | Driven by cured & seared pork proteins, simmered poultry broth & collagen, and aggressive Maillard searing & fond development. |
-| Heat   |     4 | Driven by crushed red pepper flakes, warm smoked Spanish paprika, and freshly cracked black pepper piperine. |
+| Sweet  |     5 | Brown sugar and caramelized onions. |
+| Tang   |     4 | Apple cider vinegar. |
+| Bitter |     4 | Collard greens and wood smoke. |
+| Savory |     7 | Smoked bacon and cured pork, butter, and kosher salt. |
+| Umami  |     5 | Smoked pork and seared pan fond. |
+| Heat   |     5 | Crushed red pepper, smoked paprika, and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Silky, long-simmered collard ribbons bathed in smoky, bacon-infused potlikker
+- Primary Texture: Tender simmered collard greens bathed in smoky bacon potlikker.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, caramelized alliums, browned butter & roasted pan fond.
+- Aromatic Backbone: Wood smoke and bacon, tangy vinegar, sautéed onion and garlic.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [3,6,3,9,9,4]`
+- `[sweet, sour, bitter, salty, umami, heat] = [5,4,4,7,5,5]`

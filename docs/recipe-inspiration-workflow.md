@@ -15,7 +15,7 @@ Record:
 
 Repository output:
 - `recipes/<slug>/original.md`
-- `status: placeholder`
+- `recipes/<slug>/baseline.md` with `status: idea` (legacy `status: placeholder` is also recognized as `idea`)
 
 ### 2. Shape the experiment
 Before cooking, define the smallest useful test.
@@ -28,10 +28,10 @@ Record:
 - A rough ingredient and equipment list
 
 Repository output:
-- `recipes/<slug>/baseline.md`
+- `recipes/<slug>/baseline.md` with `status: prototype`
 - `.livingkitchen/<slug>/flavor_profile.md`
 
-The baseline may contain `TBD` quantities. It is a test plan, not a claim that the recipe is finished.
+The baseline may contain starting estimates or `TBD` quantities. It is a test plan, not a claim that the recipe is proven.
 
 ### 3. Cook and observe
 Cook the smallest practical batch. Do not try to perfect every dimension at once.
@@ -46,6 +46,7 @@ Record field notes for:
 Repository output:
 - `recipes/<slug>/field_notes.md`
 - `.livingkitchen/<slug>/field_notes.jsonl`
+- Update `status: testing` in `recipes/<slug>/baseline.md` (directly in Markdown or via the Proving Ground stage switcher in AutoMise)
 
 ### 4. Evaluate
 After the cook, decide what happened.
@@ -58,7 +59,7 @@ Use one of these outcomes:
 - **Discard:** the idea is not worth further effort.
 
 ### 5. Promote or park
-A promoted recipe should have:
+A promoted recipe (`status: proven`) should have:
 - Measured ingredients
 - Repeatable procedure
 - Timing and serving information

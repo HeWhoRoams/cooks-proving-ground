@@ -1,9 +1,11 @@
 import React from 'react';
 
-export default function FlavorRadar({ profile, variant = 'baseline' }) {
+export default function FlavorRadar({ profile, variant = 'baseline', status = 'proven' }) {
   if (!profile || !profile.axes || profile.axes.length === 0) {
     return null;
   }
+
+  const isProvisional = status && status !== 'proven';
 
   const axes = profile.axes;
   const numAxes = axes.length;
@@ -37,7 +39,7 @@ export default function FlavorRadar({ profile, variant = 'baseline' }) {
           )}
         </div>
         <span className="text-xs text-eats-muted uppercase tracking-wider font-mono">
-          Taste Profile (0–10)
+          {isProvisional ? 'Provisional Estimate (0–10)' : 'Taste Profile (0–10)'}
         </span>
       </div>
 

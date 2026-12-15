@@ -15,7 +15,7 @@ Paste a recipe into the Hermes Slack conversation. The recipe intake workflow wi
 1. Resolve the active vault and inspect its Git status.
 2. Convert the pasted text into a slug.
 3. Write a faithful source transcription to `recipes/<slug>/original.md`.
-4. Write a structured placeholder or validated recipe to `recipes/<slug>/baseline.md`.
+4. Write a structured concept (`status: idea`) or cookable starting draft (`status: prototype`) to `recipes/<slug>/baseline.md`. Only recipes that have been physically cooked and vetted should carry `status: proven` (use `status: testing` while actively iterating after a first cook).
 5. Write `.livingkitchen/<slug>/flavor_profile.md`.
 6. Validate the recipe and preserve uncertainty instead of inventing measurements.
 7. Verify AutoMise is serving the same vault and that the recipe appears in `/api/dishes`.

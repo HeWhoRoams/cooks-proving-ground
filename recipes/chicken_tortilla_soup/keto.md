@@ -2,6 +2,7 @@
 name: keto
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/chicken_tortilla_soup/baseline.md
 ---

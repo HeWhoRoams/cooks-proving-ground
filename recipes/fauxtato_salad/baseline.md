@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/fauxtato_salad/original.md
   - .livingkitchen/fauxtato_salad/flavor_profile.md

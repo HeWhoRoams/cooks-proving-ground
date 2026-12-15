@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     6 | Driven by naturally sweet coastal lump crab, sweet caramelized alliums, and natural dairy lactose. |
-| Tang   |     4 | Driven by bright lemon citrus, dry sherry wine deglaze, and cultured dairy lactic tang. |
-| Bitter |     1 | Subtle note from fresh herbaceous chlorophyll notes. |
-| Savory |     9 | Driven by briny coastal blue crab, aged salted cheeses, and bold spiced salt seasoning blend. |
-| Umami  |     9 | Driven by fermented Worcestershire sauce, aged cheese caseins & free glutamates, and sweet-savory marine crab glutamates. |
-| Heat   |     4 | Driven by spiced Old Bay & pepper blend, pungent allium warmth, and fat-soluble spice blooming in hot oil. |
+| Sweet  |     4 | Sweet lump crabmeat, sweet cooked shallots, and dairy sweetness. |
+| Tang   |     3 | Dry sherry, fresh lemon, and cultured cheese tang. |
+| Bitter |     1 | Light touch from fresh herbs. |
+| Savory |     8 | Salted melting cheeses, sweet-briny crabmeat, and Old Bay seasoning. |
+| Umami  |     8 | Aged cheeses, lump crabmeat, and Worcestershire sauce. |
+| Heat   |     2 | Light touch from Old Bay spice blend. |
 
 ## Texture Goals
-- Primary Texture: Velvety, strainer-smoothed cream velouté studded with tender lumps of sweet blue crab
+- Primary Texture: Smooth, velvety cream bisque studded with tender lumps of sweet crabmeat.
 
 ## Aroma Cues
-- Aromatic Backbone: Caramelized alliums, bright citrus & aromatics, browned butter & roasted pan fond.
+- Aromatic Backbone: Bright citrus and aromatics, sautéed shallots and garlic, seared pan fond.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [6,4,1,9,9,4]`
+- `[sweet, sour, bitter, salty, umami, heat] = [4,3,1,8,8,2]`

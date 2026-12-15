@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 2
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     2 | Subtle note from slow allium caramelization. |
-| Tang   |     3 | Driven by fermented chili vinegar tang and cultured dairy lactic tang. |
-| Bitter |     1 | Driven by phenolic hardwood smoke & toasted spices, high-heat surface charring, and low-and-slow hardwood smoke. |
-| Savory |     9 | Driven by deeply seasoned seared beef, emulsified savory melting cheeses, and aged salted cheeses. |
-| Umami  |     9 | Driven by browned mushroom guanylate, aged cheese caseins & free glutamates, and Maillard-seared beef fond & nucleotides. |
-| Heat   |     4 | Driven by garlicky Sriracha chili paste, warm smoked Spanish paprika, and pungent allium warmth. |
+| Sweet  |     2 | Light touch from caramelized onions. |
+| Tang   |     2 | Light touch from chili-vinegar sauce and cultured cheese tang. |
+| Bitter |     0 | Virtually no bitterness. |
+| Savory |     8 | Seasoned beef, salted melting cheeses, and butter. |
+| Umami  |     8 | Beef, browned mushrooms, and aged cheeses. |
+| Heat   |     5 | Sriracha and smoked paprika. |
 
 ## Texture Goals
-- Primary Texture: Tender ribbons of seared ribeye enveloped in a glossy, unbroken cheese emulsion
+- Primary Texture: Tender sliced ribeye folded into a glossy, cohesive melted cheese sauce.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, toasted chiles, caramelized alliums.
+- Aromatic Backbone: Warm chiles, sautéed onion, sharp melted cheese.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [2,3,1,9,9,4]`
+- `[sweet, sour, bitter, salty, umami, heat] = [2,2,0,8,8,5]`

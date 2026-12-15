@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     3 | Driven by glossy glaze reduction. |
-| Tang   |     5 | Driven by fermented chili vinegar tang. |
-| Bitter |     2 | Driven by toasted whole spice aromatics and high-heat surface charring. |
-| Savory |     8 | Driven by saline fermented soy sauce, rich browned & emulsified butter, and layered Diamond Crystal kosher salt. |
-| Umami  |     8 | Driven by brewed soy sauce glutamates and aggressive Maillard searing & fond development. |
-| Heat   |     7 | Driven by fermented chili-garlic paste and pungent allium warmth. |
+| Sweet  |     0 | Minimal sweetness; savory and acidic notes lead. |
+| Tang   |     2 | Light touch from chili-vinegar sauce. |
+| Bitter |     1 | Light touch from high-heat charring. |
+| Savory |     6 | Soy sauce, butter, and kosher salt. |
+| Umami  |     5 | Soy sauce and seared pan fond. |
+| Heat   |     5 | Chili-garlic paste. |
 
 ## Texture Goals
-- Primary Texture: Spoon-tender braised beef cubes suspended in a glossy, velvety chile-bean gravy
+- Primary Texture: Snappy, tender-crisp green beans with blistered skins and a glossy spiced glaze.
 
 ## Aroma Cues
-- Aromatic Backbone: Toasted chiles, caramelized alliums, browned butter & roasted pan fond.
+- Aromatic Backbone: Warm chiles, seared pan fond, warm spices.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [3,5,2,8,8,7]`
+- `[sweet, sour, bitter, salty, umami, heat] = [0,2,1,6,5,5]`

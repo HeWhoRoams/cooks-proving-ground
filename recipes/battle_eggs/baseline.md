@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/battle_eggs/original.md
   - .livingkitchen/battle_eggs/flavor_profile.md

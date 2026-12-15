@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/seder_brisket/original.md
   - .livingkitchen/seder_brisket/flavor_profile.md

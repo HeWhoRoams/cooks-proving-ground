@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/thai_peanut_wing_sauce/original.md
   - .livingkitchen/thai_peanut_wing_sauce/flavor_profile.md

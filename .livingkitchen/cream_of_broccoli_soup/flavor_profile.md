@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     4 | Driven by sweet caramelized alliums, natural dairy lactose, and glossy glaze reduction. |
-| Tang   |     3 | Driven by bright lemon citrus. |
-| Bitter |     2 | Driven by tender green broccoli florets, toasted whole spice aromatics, and dry-pan spice & chile toasting. |
-| Savory |     7 | Driven by rich browned & emulsified butter, toasted salted nuts & seeds, and layered Diamond Crystal kosher salt. |
-| Umami  |     8 | Driven by hydrolyzed collagen gelatin body. |
-| Heat   |     2 | Driven by freshly cracked black pepper piperine and fat-soluble spice blooming in hot oil. |
+| Sweet  |     2 | Light touch from caramelized onions and dairy sweetness. |
+| Tang   |     4 | Fresh lemon. |
+| Bitter |     2 | Light touch from broccoli. |
+| Savory |     4 | Butter, kosher salt, and sautéed aromatics. |
+| Umami  |     2 | Light touch from gelatin richness. |
+| Heat   |     1 | Light touch from black pepper. |
 
 ## Texture Goals
-- Primary Texture: Silky, gelatin-fortified broccoli purée contrasted with crunchy toasted almonds
+- Primary Texture: Silky blended broccoli soup contrasted with crunchy toasted almonds.
 
 ## Aroma Cues
-- Aromatic Backbone: Caramelized alliums, bright citrus & aromatics, browned butter & roasted pan fond.
+- Aromatic Backbone: Bright citrus and aromatics, sautéed onion, nutty browned butter.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [4,3,2,7,8,2]`
+- `[sweet, sour, bitter, salty, umami, heat] = [2,4,2,4,2,1]`

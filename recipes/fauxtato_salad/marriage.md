@@ -2,6 +2,7 @@
 name: marriage
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/fauxtato_salad/baseline.md
 ---

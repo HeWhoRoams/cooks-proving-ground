@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 4
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     3 | Driven by blistered sweet corn kernels, sweet caramelized alliums, and glossy glaze reduction. |
-| Tang   |     6 | Driven by freshly squeezed lime juice and acidic tomato reduction. |
-| Bitter |     2 | Driven by fresh herbaceous chlorophyll notes, charred toasted corn tortilla pyrazines, and toasted dried chile tannins. |
-| Savory |     8 | Driven by savory roasted poultry, rich simmered stock & pan jus, and layered Diamond Crystal kosher salt. |
-| Umami  |     9 | Driven by simmered poultry broth & collagen, concentrated caramelized tomato glutamates, and hydrolyzed collagen gelatin body. |
-| Heat   |     5 | Driven by earthy toasted ancho & pasilla chiles, pungent chili hot sauce & chili oil, and warm smoked Spanish paprika. |
+| Sweet  |     4 | Sweet corn and caramelized onions. |
+| Tang   |     3 | Tomatoes and fresh lime juice. |
+| Bitter |     3 | Toasted dried chiles, toasted corn tortillas, and high-heat charring. |
+| Savory |     7 | Roasted poultry, rich stock, and kosher salt. |
+| Umami  |     6 | Roasted poultry, tomatoes, and savory stock. |
+| Heat   |     4 | Mild dried chiles, chili oil, and smoked paprika. |
 
 ## Texture Goals
-- Primary Texture: Stratified collagen-rich golden broth over a velvety masa base, topped with audible tortilla crunch
+- Primary Texture: Layered golden broth over a thick masa base, topped with crisp tortilla crunch.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, toasted chiles, caramelized alliums.
+- Aromatic Backbone: Warm chiles, bright citrus and aromatics, sautéed onion and garlic.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [3,6,2,8,9,5]`
+- `[sweet, sour, bitter, salty, umami, heat] = [4,3,3,7,6,4]`

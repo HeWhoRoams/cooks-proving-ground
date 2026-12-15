@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/bun_thit_nuong/original.md
   - .livingkitchen/bun_thit_nuong/flavor_profile.md

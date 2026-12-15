@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/roasted_carrots_with_harrissa_and_maple/original.md
   - .livingkitchen/roasted_carrots_with_harrissa_and_maple/flavor_profile.md

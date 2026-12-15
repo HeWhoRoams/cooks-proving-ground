@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/chili_de_niles/original.md
   - .livingkitchen/chili_de_niles/flavor_profile.md

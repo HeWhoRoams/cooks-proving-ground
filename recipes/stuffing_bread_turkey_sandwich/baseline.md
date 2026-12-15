@@ -2,7 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
-status: placeholder
+status: idea
 servings: 4
 source_files:
   - recipes/stuffing_bread_turkey_sandwich/original.md

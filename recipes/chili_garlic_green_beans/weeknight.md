@@ -2,6 +2,7 @@
 name: weeknight
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/chili_garlic_green_beans/baseline.md
 ---

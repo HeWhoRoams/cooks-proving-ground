@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/southern_collard_greens_with_bacon_optional_smoked_stems/original.md
   - .livingkitchen/southern_collard_greens_with_bacon_optional_smoked_stems/flavor_profile.md

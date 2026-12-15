@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     4 | Driven by caramelized brown sugar, sweet caramelized alliums, and slow allium caramelization. |
-| Tang   |     5 | Driven by sharp apple cider vinegar, freshly squeezed lime juice, and crisp acid-cured pickles. |
-| Bitter |     3 | Driven by unsweetened dark chocolate polyphenols, espresso-ground roasted coffee, and toasted dried chile tannins. |
-| Savory |     9 | Driven by deeply seasoned seared beef, aged salted cheeses, and saline fermented soy sauce. |
-| Umami  |    10 | Driven by inosinate-rich oil-packed anchovy fillets, concentrated Marmite yeast glutamates, and brewed soy sauce glutamates. |
-| Heat   |     7 | Driven by fiery fresh bird's eye chiles, fresh diced jalapeño pepper, and toasted New Mexico & cascabel chiles. |
+| Sweet  |     5 | Brown sugar and caramelized onions. |
+| Tang   |     7 | Apple cider vinegar, tomatoes, and chili-vinegar sauce. |
+| Bitter |     6 | Unsweetened dark chocolate, ground coffee, and toasted dried chiles. |
+| Savory |     9 | Seared beef, soy sauce, and rich stock. |
+| Umami  |    10 | Oil-packed anchovies, Marmite, and browned beef. |
+| Heat   |    10 | Bird's-eye chiles, dried red chiles, and hot sauce. |
 
 ## Texture Goals
-- Primary Texture: Spoon-tender braised beef cubes suspended in a glossy, velvety chile-bean gravy
+- Primary Texture: Tender braised beef suspended in a rich, glossy chile gravy.
 
 ## Aroma Cues
-- Aromatic Backbone: Toasted chiles, caramelized alliums, bright citrus & aromatics.
+- Aromatic Backbone: Warm chiles, bright citrus and aromatics, tangy vinegar.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [4,5,3,9,10,7]`
+- `[sweet, sour, bitter, salty, umami, heat] = [5,7,6,9,10,10]`

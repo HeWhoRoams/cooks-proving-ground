@@ -6,6 +6,7 @@ servings: 2
 prep_time: 3 mins
 cook_time: 10 mins
 total_time: 13 mins
+status: proven
 ---
 
 # Cast-Iron Pan-Seared Ribeye (15-Minute Weeknight Method)

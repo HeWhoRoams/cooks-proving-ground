@@ -2,7 +2,7 @@
 name: baseline
 version: 2
 timestamp: T0
-status: placeholder
+status: proven
 source_files:
   - recipes/tims_coleslaw/original.md
   - .livingkitchen/tims_coleslaw/flavor_profile.md

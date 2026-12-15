@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     5 | Driven by minced dried apricots, black cherry juice reduction, and natural carrot sugars. |
-| Tang   |     7 | Driven by sharp apple cider vinegar, aged red wine vinegar, and acidic tomato reduction. |
-| Bitter |     4 | Driven by phenolic hardwood smoke & toasted spices and toasted whole spice aromatics. |
-| Savory |     8 | Driven by deeply seasoned seared beef, rich browned & emulsified butter, and layered Diamond Crystal kosher salt. |
-| Umami  |     9 | Driven by Maillard-seared beef fond & nucleotides, concentrated caramelized tomato glutamates, and aggressive Maillard searing & fond development. |
-| Heat   |     6 | Driven by warm smoked Spanish paprika, freshly cracked black pepper piperine, and pungent allium warmth. |
+| Sweet  |     6 | Dried apricots, black cherry juice, and simmered carrots. |
+| Tang   |     7 | Apple cider vinegar, red wine vinegar, and tomatoes. |
+| Bitter |     0 | Virtually no bitterness. |
+| Savory |     7 | Seared beef, kosher salt, and butter. |
+| Umami  |     7 | Browned beef, tomatoes, and seared pan fond. |
+| Heat   |     2 | Light touch from smoked paprika and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Fork-tender sliced brisket with a caramelized bark and silky, butter-mounted gravy
+- Primary Texture: Fork-tender sliced brisket with a caramelized exterior and silky pan gravy.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, caramelized alliums, browned butter & roasted pan fond.
+- Aromatic Backbone: Tangy vinegar, sautéed onion and garlic, seared pan fond.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [5,7,4,8,9,6]`
+- `[sweet, sour, bitter, salty, umami, heat] = [6,7,0,7,7,2]`

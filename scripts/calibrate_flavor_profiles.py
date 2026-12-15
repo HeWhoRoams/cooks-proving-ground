@@ -74,11 +74,16 @@ def render_flavor_profile_md(slug: str, title: str, fp) -> str:
     return "\n".join(lines)
 
 
-def calibrate_all(recipes_dir: str = "recipes", lk_dir: str = ".livingkitchen") -> int:
+HANDWRITTEN_PROFILES = {"battle_eggs", "lao_burger", "nam_khao"}
+
+
+def calibrate_all(recipes_dir: str = "recipes", lk_dir: str = ".livingkitchen", force: bool = False) -> int:
     updated = 0
     for slug in sorted(os.listdir(recipes_dir)):
         dish_dir = os.path.join(recipes_dir, slug)
         if not os.path.isdir(dish_dir):
+            continue
+        if slug in HANDWRITTEN_PROFILES:
             continue
 
         baseline_path = os.path.join(dish_dir, "baseline.md")
@@ -96,21 +101,17 @@ def calibrate_all(recipes_dir: str = "recipes", lk_dir: str = ".livingkitchen") 
 
         base_fp = parse_flavor_profile(slug, fp_path) if os.path.exists(fp_path) else None
 
-        # Clear boilerplate or previously auto-generated "Driven by " / "Subtle note from " anchors
-        # while preserving custom handwritten notes (like battle_eggs).
         if base_fp:
-            for ax in base_fp.axes:
-                if (
-                    is_boilerplate_anchor(ax.anchor)
-                    or ax.score == 0.0
-                    or ax.anchor.startswith(("Driven by ", "Subtle note from "))
-                ):
-                    ax.anchor = ""
-            if base_fp.aroma and any(
-                base_fp.aroma.startswith(p)
-                for p in ("Hardwood smoke", "Toasted chiles", "Caramelized alliums", "Bright citrus", "Browned butter", "Bloomed warm", "Sharp vinegar")
-            ):
-                base_fp.aroma = ""
+            was_auto_generated = force or any(
+                is_boilerplate_anchor(ax.anchor)
+                or ax.score == 0.0
+                or ax.anchor.startswith(("Driven by ", "Subtle note from ", "Restrained sweetness", "Minimal bitterness"))
+                for ax in base_fp.axes
+            )
+            if not was_auto_generated and len(base_fp.axes) == 6:
+                continue
+
+            base_fp = None
 
         enriched = enrich_flavor_profile(base_fp, recipe, recipe)
         if not enriched:
@@ -127,5 +128,6 @@ def calibrate_all(recipes_dir: str = "recipes", lk_dir: str = ".livingkitchen") 
 
 
 if __name__ == "__main__":
-    count = calibrate_all()
+    force_flag = "--force" in sys.argv
+    count = calibrate_all(force=force_flag)
     print(f"\nCalibrated {count} flavor profile(s).")

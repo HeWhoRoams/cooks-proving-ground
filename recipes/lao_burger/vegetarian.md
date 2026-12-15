@@ -2,7 +2,7 @@
 name: vegetarian
 version: 1
 timestamp: 2026-12-13
-status: placeholder
+status: prototype
 servings: 2
 variation_of: lao_burger
 recipe_stage: chef-generated-prototype

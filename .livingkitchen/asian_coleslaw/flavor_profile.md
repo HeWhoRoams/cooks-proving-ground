@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Modern Empirical
-- Occasion: Dinner
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     3 | Driven by natural carrot sugars. |
-| Tang   |     4 | Driven by crisp rice vinegar. |
-| Bitter |     5 | Driven by crisp raw cruciferous cabbage, fresh herbaceous chlorophyll notes, and dry-pan spice & chile toasting. |
-| Savory |     6 | Driven by saline fermented soy sauce and sautéed garlic & onion foundation. |
-| Umami  |     4 | Driven by brewed soy sauce glutamates. |
-| Heat   |     6 | Driven by pungent chili hot sauce & chili oil, zesty ginger warmth, and pungent allium warmth. |
+| Sweet  |     1 | Light touch from shredded carrots. |
+| Tang   |     4 | Rice vinegar. |
+| Bitter |     2 | Light touch from crisp raw cabbage and fresh herbs. |
+| Savory |     5 | Soy sauce, toasted sesame oil, and fresh garlic. |
+| Umami  |     4 | Soy sauce. |
+| Heat   |     5 | Chili crisp and ginger warmth. |
 
 ## Texture Goals
-- Primary Texture: Crisp, moisture-purged shredded cabbage coated in a creamy, clinging dressing
+- Primary Texture: Crisp shredded cabbage and vegetables in a light, clinging dressing.
 
 ## Aroma Cues
-- Aromatic Backbone: Toasted chiles, caramelized alliums, bright citrus & aromatics.
+- Aromatic Backbone: Bright citrus and aromatics, toasted sesame, tangy vinegar.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [3,4,5,6,4,6]`
+- `[sweet, sour, bitter, salty, umami, heat] = [1,4,2,5,4,5]`

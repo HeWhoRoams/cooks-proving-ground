@@ -1,4 +1,5 @@
 import React from 'react';
+import { getStatusMeta } from './recipeStatus';
 
 const VARIANT_METADATA = {
   baseline: {
@@ -45,7 +46,12 @@ const VARIANT_METADATA = {
   },
 };
 
-export default function VariantTabs({ availableVariants = [], activeVariant, onSelectVariant }) {
+export default function VariantTabs({
+  availableVariants = [],
+  activeVariant,
+  onSelectVariant,
+  variantStatuses = {},
+}) {
   const preferredOrder = ['baseline', 'weeknight', 'marriage', 'keto', 'dairyfree', 'vegetarian', 'vegan'];
   const sortedVariants = availableVariants
     .filter((v) => v !== 'field_notes' && v !== 'original')
@@ -84,6 +90,13 @@ export default function VariantTabs({ availableVariants = [], activeVariant, onS
                 }`}
               >
                 <div className="flex items-center space-x-2">
+                  {variantStatuses[varName] && variantStatuses[varName] !== 'proven' && (
+                    <span
+                      title={`Status: ${getStatusMeta(variantStatuses[varName]).label}`}
+                      className={`w-2 h-2 rounded-full shrink-0 ${getStatusMeta(variantStatuses[varName]).dotClasses}`}
+                      aria-label={`Status: ${getStatusMeta(variantStatuses[varName]).label}`}
+                    />
+                  )}
                   <span className="text-xs sm:text-sm font-bold tracking-tight">
                     {meta.title}
                   </span>

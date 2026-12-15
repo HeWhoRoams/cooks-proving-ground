@@ -2,7 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
-status: placeholder
+status: idea
 servings: 8
 source_files:
   - recipes/american_coleslaw/original.md

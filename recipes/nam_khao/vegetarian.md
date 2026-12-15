@@ -2,7 +2,7 @@
 name: vegetarian
 version: 1
 timestamp: 2026-12-13
-status: placeholder
+status: prototype
 servings: 2
 variation_of: nam_khao
 recipe_stage: chef-generated-prototype

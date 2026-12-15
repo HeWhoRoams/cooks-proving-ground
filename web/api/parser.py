@@ -12,8 +12,28 @@ from web.api.models import (
     MacroProfile,
     ProcedureStep,
     QuantityToken,
+    RecipeStatus,
     VariantRecipe,
 )
+
+CANONICAL_RECIPE_STATUSES = ("idea", "prototype", "testing", "proven")
+
+_LEGACY_STATUS_MAP = {
+    "tested": "proven",
+    "vetted": "proven",
+    "verified": "proven",
+    "active": "proven",
+    "published": "proven",
+    "promoted": "proven",
+    "in_progress": "testing",
+    "in-progress": "testing",
+    "iterating": "testing",
+    "evaluating": "testing",
+    "trial": "testing",
+    "experimental": "testing",
+    "draft": "prototype",
+    "untested": "prototype",
+}
 
 # Regex for explicit dual measurements, e.g. "45 g (3 tbsp)", "60 ml (1/4 cup)", "680 g (1.5 lb)"
 DUAL_MEASUREMENT_REGEX = re.compile(
@@ -43,10 +63,92 @@ def parse_frontmatter(content: str) -> Tuple[Dict[str, Any], str]:
             body_text = parts[2]
             try:
                 fm = yaml.safe_load(fm_text) or {}
-                return fm, body_text
+                if isinstance(fm, dict):
+                    return fm, body_text
             except Exception:
                 pass
     return {}, content
+
+
+def resolve_recipe_status(
+    frontmatter: Optional[Dict[str, Any]],
+    default_status: RecipeStatus = "proven",
+) -> RecipeStatus:
+    """Normalizes frontmatter status and legacy placeholder/prototype fields into the 4-stage Proving Ground lifecycle."""
+    fm = frontmatter or {}
+    raw_status = str(fm.get("status") or "").strip().lower()
+    raw_stage = str(fm.get("recipe_stage") or "").strip().lower()
+
+    if raw_status in CANONICAL_RECIPE_STATUSES:
+        return raw_status  # type: ignore[return-value]
+
+    if raw_status in _LEGACY_STATUS_MAP:
+        return _LEGACY_STATUS_MAP[raw_status]  # type: ignore[return-value]
+
+    if raw_status in ("placeholder", "backlog", "concept", "inspiration"):
+        if "prototype" in raw_stage:
+            return "prototype"
+        return "idea"
+
+    if "prototype" in raw_stage:
+        return "prototype"
+
+    return default_status
+
+
+def read_recipe_frontmatter(filepath: str) -> Dict[str, Any]:
+    if not os.path.exists(filepath):
+        return {}
+    with open(filepath, "r", encoding="utf-8") as f:
+        raw_content = f.read()
+    fm, _ = parse_frontmatter(raw_content)
+    return fm
+
+
+def update_recipe_status_frontmatter(filepath: str, new_status: RecipeStatus) -> RecipeStatus:
+    """Surgically updates or inserts `status: <new_status>` in a recipe Markdown file while preserving formatting and line endings."""
+    if new_status not in CANONICAL_RECIPE_STATUSES:
+        raise ValueError(f"Invalid recipe status: {new_status}")
+
+    with open(filepath, "r", encoding="utf-8", newline="") as f:
+        raw_content = f.read()
+
+    newline = "\r\n" if "\r\n" in raw_content else "\n"
+    lines = raw_content.splitlines(keepends=False)
+
+    if lines and lines[0].strip() == "---":
+        close_idx = None
+        for idx in range(1, len(lines)):
+            if lines[idx].strip() == "---":
+                close_idx = idx
+                break
+
+        if close_idx is not None:
+            status_idx = None
+            insert_after_idx = close_idx - 1
+            for idx in range(1, close_idx):
+                stripped = lines[idx].strip()
+                if re.match(r"^status\s*:", stripped, re.IGNORECASE):
+                    status_idx = idx
+                    break
+                if re.match(r"^(timestamp|version)\s*:", stripped, re.IGNORECASE):
+                    insert_after_idx = idx
+
+            if status_idx is not None:
+                lines[status_idx] = f"status: {new_status}"
+            else:
+                lines.insert(insert_after_idx + 1, f"status: {new_status}")
+
+            trailing_nl = newline if raw_content.endswith(("\n", "\r\n")) else ""
+            updated = newline.join(lines) + trailing_nl
+            with open(filepath, "w", encoding="utf-8", newline="") as f:
+                f.write(updated)
+            return new_status
+
+    header = f"---{newline}status: {new_status}{newline}---{newline}{newline}"
+    with open(filepath, "w", encoding="utf-8", newline="") as f:
+        f.write(header + raw_content)
+    return new_status
 
 
 def tokenize_step_text(text: str) -> Tuple[List[QuantityToken], Optional[int]]:
@@ -235,11 +337,18 @@ def categorize_ingredient(name: str) -> str:
     return "Main Ingredients"
 
 
-def parse_recipe_markdown(dish_slug: str, variant_name: str, filepath: str) -> VariantRecipe:
+def parse_recipe_markdown(
+    dish_slug: str,
+    variant_name: str,
+    filepath: str,
+    fallback_status: RecipeStatus = "proven",
+) -> VariantRecipe:
     with open(filepath, "r", encoding="utf-8") as f:
         raw_content = f.read()
 
     fm, body = parse_frontmatter(raw_content)
+    status = resolve_recipe_status(fm, default_status=fallback_status)
+    recipe_stage = str(fm.get("recipe_stage")).strip() if fm.get("recipe_stage") else None
 
     title_match = re.search(r"^#\s+(.+)$", body, re.MULTILINE)
     title = title_match.group(1).strip() if title_match else f"{dish_slug} ({variant_name})"
@@ -419,6 +528,8 @@ def parse_recipe_markdown(dish_slug: str, variant_name: str, filepath: str) -> V
         dish_slug=dish_slug,
         variant_name=variant_name,
         version=fm.get("version", 1),
+        status=status,
+        recipe_stage=recipe_stage,
         title=title,
         overview=overview_text,
         default_servings=servings,
@@ -463,15 +574,28 @@ def parse_flavor_profile(dish_slug: str, filepath: str) -> Optional[FlavorProfil
     elif axes:
         vector = [a.score for a in axes]
 
-    texture_m = re.search(r"Primary Texture:\s*([^\n\.]+)", content, re.IGNORECASE)
-    aroma_m = re.search(r"Aromatic Backbone:\s*([^\n\.]+)", content, re.IGNORECASE)
+    texture_m = re.search(r"Primary Texture:\s*([^\n]+)", content, re.IGNORECASE)
+    aroma_m = re.search(r"Aromatic Backbone:\s*([^\n]+)", content, re.IGNORECASE)
+
+    primary_texture = texture_m.group(1).strip() if texture_m else ""
+    aroma = aroma_m.group(1).strip() if aroma_m else ""
+
+    if not primary_texture:
+        tex_sec = re.search(r"##\s+Texture Goals\s*\n+(?:[-*]\s*)([^\n]+)", content, re.IGNORECASE)
+        if tex_sec:
+            primary_texture = tex_sec.group(1).strip()
+
+    if not aroma:
+        aroma_sec = re.search(r"##\s+Aroma Cues\s*\n+(?:[-*]\s*)([^\n]+)", content, re.IGNORECASE)
+        if aroma_sec:
+            aroma = aroma_sec.group(1).strip()
 
     cuisine_m = re.search(r"Cuisine(?:\s+Focus)?:\s*([^\n\.]+)", content, re.IGNORECASE)
     occasion_m = re.search(r"Occasion:\s*([^\n\.]+)", content, re.IGNORECASE)
     servings_m = re.search(r"Servings:\s*(\d+)", content, re.IGNORECASE)
 
-    cuisine = cuisine_m.group(1).strip() if cuisine_m else "Modern Empirical"
-    occasion = occasion_m.group(1).strip() if occasion_m else "Dinner"
+    cuisine = cuisine_m.group(1).strip() if cuisine_m else "Home Kitchen"
+    occasion = occasion_m.group(1).strip() if occasion_m else "Everyday"
     servings = int(servings_m.group(1)) if servings_m else 8
 
     return FlavorProfile(
@@ -480,8 +604,8 @@ def parse_flavor_profile(dish_slug: str, filepath: str) -> Optional[FlavorProfil
         servings=servings,
         axes=axes,
         vector=vector,
-        primary_texture=texture_m.group(1).strip() if texture_m else "",
-        aroma=aroma_m.group(1).strip() if aroma_m else "",
+        primary_texture=primary_texture,
+        aroma=aroma,
     )
 
 
@@ -509,38 +633,38 @@ def list_dishes(recipes_dir: str = "recipes", livingkitchen_dir: str = ".livingk
 
             title = slug.replace("_", " ").title()
             baseline_path = os.path.join(entry.path, "baseline.md")
-            category = "Test Kitchen Mains"
-            kicker = ""
+            category = "Mains"
             active_time = "30 mins"
             total_time = "1 hr"
             calories = None
             why_highlight = ""
 
             s_lower = slug.lower()
-            if any(k in s_lower for k in ["chili", "soup", "stew", "braise"]):
+            if "sauce" in s_lower:
+                category = "Sauces & Condiments"
+            elif any(k in s_lower for k in ["soup", "stew", "braise", "bisque"]) or s_lower.startswith("chili_de_"):
                 category = "Soups, Stews & Braises"
-                kicker = "Proving Ground • Definitive Recipe"
-            elif any(k in s_lower for k in ["egg", "smoke", "bbq", "grill", "wing"]):
-                category = "Tailgate, Smoke & Grill"
-                kicker = "Pitmaster Project • Open Flame"
-            elif any(k in s_lower for k in ["crab", "seafood", "bisque", "fish"]):
+            elif any(k in s_lower for k in ["crab", "seafood", "fish"]):
                 category = "Seafood & Coastal"
-                kicker = "Coastal Technique"
-            elif any(k in s_lower for k in ["bun_thit_nuong", "noodle", "vietnamese", "vermicelli"]):
+            elif any(k in s_lower for k in ["bun_thit_nuong", "noodle", "vermicelli", "nam_khao"]):
                 category = "Noodles & Southeast Asian"
-                kicker = "Street Food Technique"
-            elif any(k in s_lower for k in ["beef", "steak", "brisket", "meatloaf", "cheesesteak"]):
-                category = "Beef & Hearty Roasts"
-                kicker = "Cast-Iron Technique • Butcher & Sear" if "cheesesteak" in s_lower else "Butcher & Braise"
-            elif any(k in s_lower for k in ["salad", "bean", "carrot", "sprout", "broccoli"]):
+            elif any(k in s_lower for k in ["slaw", "salad", "bean", "carrot", "sprout", "collard", "potato", "fauxtato"]):
                 category = "Vegetables & Sides"
-                kicker = "High-Heat Technique"
+            elif any(k in s_lower for k in ["beef", "steak", "brisket", "meatloaf", "cheesesteak", "burger", "battle_eggs"]):
+                category = "Beef & Hearty Roasts"
 
+            status: RecipeStatus = "idea"
+            recipe_stage: Optional[str] = None
             if os.path.exists(baseline_path):
+                baseline_fm = read_recipe_frontmatter(baseline_path)
+                if baseline_fm.get("category"):
+                    category = str(baseline_fm["category"]).strip()
                 recipe = parse_recipe_markdown(slug, "baseline", baseline_path)
                 title = recipe.title
                 servings = recipe.default_servings
                 desc = recipe.overview
+                status = recipe.status
+                recipe_stage = recipe.recipe_stage
                 if recipe.macros and recipe.macros.calories:
                     calories = int(recipe.macros.calories)
                 if recipe.why_it_works:
@@ -564,6 +688,15 @@ def list_dishes(recipes_dir: str = "recipes", livingkitchen_dir: str = ".livingk
                 servings = 8
                 desc = ""
 
+            variant_statuses: Dict[str, RecipeStatus] = {}
+            for var_name in variants:
+                if var_name == "baseline":
+                    variant_statuses[var_name] = status
+                else:
+                    var_path = os.path.join(entry.path, f"{var_name}.md")
+                    var_fm = read_recipe_frontmatter(var_path)
+                    variant_statuses[var_name] = resolve_recipe_status(var_fm, default_status=status)
+
             fp_path = os.path.join(livingkitchen_dir, slug, "flavor_profile.md")
             has_fp = os.path.exists(fp_path)
 
@@ -573,7 +706,9 @@ def list_dishes(recipes_dir: str = "recipes", livingkitchen_dir: str = ".livingk
                     title=title,
                     description=desc,
                     category=category,
-                    kicker=kicker,
+                    status=status,
+                    recipe_stage=recipe_stage,
+                    variant_statuses=variant_statuses,
                     default_servings=servings,
                     active_time=active_time,
                     total_time=total_time,

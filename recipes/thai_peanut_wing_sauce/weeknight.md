@@ -2,6 +2,7 @@
 name: weeknight
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/thai_peanut_wing_sauce/baseline.md
 ---

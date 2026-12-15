@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/blue_crab_medallions/original.md
   - .livingkitchen/blue_crab_medallions/flavor_profile.md

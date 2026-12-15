@@ -2,6 +2,7 @@
 name: keto
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/cream_of_broccoli_soup/baseline.md
 ---

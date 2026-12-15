@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     5 | Driven by caramelized brown sugar, reduced ketchup glaze, and natural carrot sugars. |
-| Tang   |     5 | Driven by sharp apple cider vinegar, cultured buttermilk tang, and acidic tomato reduction. |
-| Bitter |     2 | Driven by fresh herbaceous chlorophyll notes, phenolic hardwood smoke & toasted spices, and toasted whole spice aromatics. |
-| Savory |    10 | Driven by seasoned savory pork & rendered fat, deeply seasoned seared beef, and aged salted cheeses. |
-| Umami  |    10 | Driven by inosinate-rich oil-packed anchovy fillets, concentrated Marmite yeast glutamates, and fermented first-press fish sauce (nước mắm). |
-| Heat   |     2 | Driven by warm smoked Spanish paprika, freshly cracked black pepper piperine, and pungent allium warmth. |
+| Sweet  |     6 | Brown sugar, ketchup, and simmered carrots. |
+| Tang   |     7 | Apple cider vinegar, buttermilk, and tomatoes. |
+| Bitter |     1 | Light touch from fresh herbs. |
+| Savory |    10 | Seared beef, seasoned pork, and salted melting cheeses. |
+| Umami  |    10 | Oil-packed anchovies, Marmite, and fish sauce. |
+| Heat   |     2 | Light touch from smoked paprika and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Juicy, gelatin-stabilized beef and pork slice crowned with a tacky, caramelized triple-glaze lacquer
+- Primary Texture: Juicy beef and pork slice crowned with a sticky, caramelized glaze.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, caramelized alliums, browned butter & roasted pan fond.
+- Aromatic Backbone: Tangy vinegar, sautéed onion and garlic, seared pan fond.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [5,5,2,10,10,2]`
+- `[sweet, sour, bitter, salty, umami, heat] = [6,7,1,10,10,2]`

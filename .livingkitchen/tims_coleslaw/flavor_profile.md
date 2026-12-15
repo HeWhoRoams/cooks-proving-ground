@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Modern Empirical
-- Occasion: Dinner
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     6 | Driven by balanced granulated sugar, natural carrot sugars, and sweet caramelized alliums. |
-| Tang   |     8 | Driven by sharp apple cider vinegar, crisp rice vinegar, and pungent mustard seed. |
-| Bitter |     5 | Driven by crisp raw cruciferous cabbage, fresh herbaceous chlorophyll notes, and toasted whole spice aromatics. |
-| Savory |     8 | Driven by bold spiced salt seasoning blend, layered Diamond Crystal kosher salt, and sautéed garlic & onion foundation. |
-| Umami  |     4 | Driven by emulsified egg yolk phospholipids. |
-| Heat   |     4 | Driven by allyl isothiocyanate mustard bite, freshly cracked black pepper piperine, and pungent allium warmth. |
+| Sweet  |     4 | Granulated sugar and shredded carrots. |
+| Tang   |     6 | Apple cider or rice vinegar, Dijon mustard, and creamy mayonnaise. |
+| Bitter |     2 | Light touch from crisp raw cabbage and fresh herbs. |
+| Savory |     4 | Celery salt, mayonnaise, and salt. |
+| Umami  |     1 | Light touch from mayonnaise. |
+| Heat   |     1 | Light touch from Dijon mustard bite and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Crisp, moisture-purged shredded cabbage coated in a creamy, clinging dressing
+- Primary Texture: Crisp, drained shredded cabbage coated in a creamy, clinging dressing.
 
 ## Aroma Cues
-- Aromatic Backbone: Caramelized alliums, sharp vinegar lift.
+- Aromatic Backbone: Tangy vinegar, crisp fresh cabbage, warm spices.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [6,8,5,8,4,4]`
+- `[sweet, sour, bitter, salty, umami, heat] = [4,6,2,4,1,1]`

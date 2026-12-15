@@ -1,5 +1,7 @@
-from typing import List, Optional, Dict, Any
+from typing import List, Optional, Dict, Any, Literal
 from pydantic import BaseModel, Field
+
+RecipeStatus = Literal["idea", "prototype", "testing", "proven"]
 
 
 class QuantityToken(BaseModel):
@@ -67,6 +69,8 @@ class VariantRecipe(BaseModel):
     dish_slug: str
     variant_name: str
     version: int = 1
+    status: RecipeStatus = "proven"
+    recipe_stage: Optional[str] = None
     title: str
     overview: str = ""
     default_servings: int = 8
@@ -86,8 +90,10 @@ class DishSummary(BaseModel):
     slug: str
     title: str
     description: str = ""
-    category: str = "Test Kitchen Mains"
-    kicker: str = ""
+    category: str = "Mains"
+    status: RecipeStatus = "proven"
+    recipe_stage: Optional[str] = None
+    variant_statuses: Dict[str, RecipeStatus] = Field(default_factory=dict)
     default_servings: int = 8
     active_time: str = ""
     total_time: str = ""
@@ -95,6 +101,18 @@ class DishSummary(BaseModel):
     why_it_works_highlight: str = ""
     available_variants: List[str] = Field(default_factory=list)
     has_flavor_profile: bool = False
+
+
+class UpdateRecipeStatusRequest(BaseModel):
+    status: RecipeStatus
+    variant: str = "baseline"
+
+
+class UpdateRecipeStatusResponse(BaseModel):
+    dish_slug: str
+    variant: str
+    status: RecipeStatus
+    updated_file: str
 
 
 class FieldNoteEntry(BaseModel):

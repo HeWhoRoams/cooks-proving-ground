@@ -6,6 +6,7 @@ servings: 2
 prep_time: 10 mins
 cook_time: 12 mins
 total_time: 22 mins
+status: proven
 ---
 
 # Cast-Iron Pan-Seared Ribeye with Brown Butter & Thyme

@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/mac_n_cheese/original.md
   - .livingkitchen/mac_n_cheese/flavor_profile.md

@@ -2,7 +2,7 @@
 name: baseline
 version: 2
 timestamp: 2026-12-13
-status: placeholder
+status: prototype
 servings: 2
 recipe_stage: chef-generated-prototype
 ---

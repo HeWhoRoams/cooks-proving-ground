@@ -23,10 +23,10 @@ def format_step_tokens(step_text):
     return res
 
 variant_titles = {
-    'baseline': 'Classic Pitmaster Smoked (Baseline)',
+    'baseline': 'Classic Smoked (Baseline)',
     'weeknight': 'Weeknight Air Fryer (Under 25 Mins)',
     'marriage': 'Elevated Wagyu & Smoked Gouda',
-    'keto': 'Low-Carb Keto Pitmaster (4.5g Net Carbs)',
+    'keto': 'Low-Carb Keto (4.5g Net Carbs)',
     'dairyfree': 'Dairy-Free Jalapeño Popper',
     'vegetarian': 'Vegetarian Edition',
     'vegan': 'Vegan Edition'
@@ -190,7 +190,7 @@ for d in dishes_list:
         'slug': slug,
         'title': d.title,
         'category': d.category,
-        'kicker': d.kicker,
+        'status': d.status,
         'active_time': d.active_time,
         'total_time': d.total_time,
         'calories': d.calories,
@@ -254,7 +254,8 @@ full_html = f'''<!DOCTYPE html>
         <div class="max-w-6xl mx-auto px-4 sm:px-6 flex items-center space-x-2 overflow-x-auto py-2 text-xs font-semibold uppercase tracking-wider text-stone-600 no-scrollbar">
           <button onclick="setCategory('All Recipes')" id="cat-all" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white">All Recipes</button>
           <button onclick="setCategory('Soups, Stews &amp; Braises')" id="cat-soups" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Soups &amp; Stews</button>
-          <button onclick="setCategory('Tailgate, Smoke &amp; Grill')" id="cat-tailgate" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Tailgate &amp; Smoke</button>
+          <button onclick="setCategory('Beef &amp; Hearty Roasts')" id="cat-beef" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Beef &amp; Roasts</button>
+          <button onclick="setCategory('Vegetables &amp; Sides')" id="cat-sides" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Vegetables &amp; Sides</button>
           <button onclick="setCategory('Weeknight Fast')" id="cat-weeknight" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Weeknight Quick</button>
           <button onclick="setCategory('Low-Carb &amp; Keto')" id="cat-keto" class="cat-btn px-3 py-1.5 rounded whitespace-nowrap hover:text-[#c8102e] hover:bg-stone-50">Low-Carb &amp; Keto</button>
         </div>
@@ -267,8 +268,8 @@ full_html = f'''<!DOCTYPE html>
       <section id="hero-section" class="bg-white border border-[#e6e4df] rounded-lg overflow-hidden shadow-xs hover:border-stone-400 transition">
         <div class="p-6 sm:p-10 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
-            <span class="text-xs font-mono font-bold tracking-widest uppercase text-[#c8102e]" id="hero-kicker">
-              THE FOOD LAB • DEFINITIVE RECIPE
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded" id="hero-status">
+              PROVEN
             </span>
             <span class="text-[11px] font-mono text-[#777777]" id="hero-category">
               Soups, Stews &amp; Braises
@@ -282,12 +283,6 @@ full_html = f'''<!DOCTYPE html>
           >
             Chili de Niles
           </h1>
-
-          <div class="flex flex-wrap items-center gap-x-4 text-xs text-[#777777]">
-            <span>By <strong class="text-[#111111]">Cook's Proving Ground</strong></span>
-            <span>•</span>
-            <span>Rigorously tested for home cooks</span>
-          </div>
 
           <p class="text-base sm:text-lg text-[#333333] font-serif leading-relaxed max-w-4xl" id="hero-desc">
             A definitive Texas-meets-Oaxaca chili built on culinary precision. Features hand-chopped, double-seared beef short ribs, a complex toasted purée of four Mexican chile varieties, and a deep umami foundation of unsweetened dark chocolate, freshly ground coffee, oil-packed anchovies, soy sauce, and Marmite.
@@ -448,11 +443,6 @@ full_html = f'''<!DOCTYPE html>
         <h1 class="text-3xl sm:text-5xl font-bold serif-title text-[#111111] tracking-tight leading-tight" id="rv-title">
           Recipe Title
         </h1>
-        <div class="text-xs text-[#777777] flex items-center space-x-3">
-          <span>By <strong>Cook's Proving Ground</strong></span>
-          <span>•</span>
-          <span>Tested &amp; developed for home cooks</span>
-        </div>
         <p class="text-base sm:text-lg text-[#333333] serif-title italic pt-1 leading-relaxed" id="rv-deck">
           Recipe summary deck.
         </p>
@@ -618,7 +608,7 @@ full_html = f'''<!DOCTYPE html>
       // Update Hero Section
       const hero = DISHES[heroDishSlug] || Object.values(DISHES)[0];
       if (hero) {{
-        document.getElementById('hero-kicker').innerText = hero.kicker || 'FEATURED RECIPE';
+        document.getElementById('hero-status').innerText = (hero.status || 'proven').toUpperCase();
         document.getElementById('hero-category').innerText = hero.category || 'Mains';
         document.getElementById('hero-title').innerText = hero.title;
         document.getElementById('hero-desc').innerText = hero.description;
@@ -664,8 +654,8 @@ full_html = f'''<!DOCTYPE html>
           >
             <div class="space-y-3">
               <div class="flex items-center justify-between text-xs">
-                <span class="font-mono font-bold tracking-wider uppercase text-[#c8102e] text-[11px]">
-                  ${{d.kicker}}
+                <span class="font-mono font-bold tracking-wider uppercase text-stone-700 text-[10px]">
+                  ${{(d.status || 'proven').toUpperCase()}}
                 </span>
                 <span class="font-mono text-[#777777] text-[10px]">
                   ${{d.category}}
@@ -717,7 +707,8 @@ full_html = f'''<!DOCTYPE html>
       }});
       if (cat === 'All Recipes') document.getElementById('cat-all').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
       if (cat === 'Soups, Stews & Braises') document.getElementById('cat-soups').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
-      if (cat === 'Tailgate, Smoke & Grill') document.getElementById('cat-tailgate').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
+      if (cat === 'Beef & Hearty Roasts') document.getElementById('cat-beef').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
+      if (cat === 'Vegetables & Sides') document.getElementById('cat-sides').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
       if (cat === 'Weeknight Fast') document.getElementById('cat-weeknight').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
       if (cat === 'Low-Carb & Keto') document.getElementById('cat-keto').className = 'cat-btn px-3 py-1.5 rounded whitespace-nowrap bg-[#c8102e] text-white';
       renderHome();

@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/mexican_street_corn_salad/original.md
   - .livingkitchen/mexican_street_corn_salad/flavor_profile.md

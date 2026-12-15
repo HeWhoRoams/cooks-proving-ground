@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/supreme_meatloaf/original.md
   - .livingkitchen/supreme_meatloaf/flavor_profile.md

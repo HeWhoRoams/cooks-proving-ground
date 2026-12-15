@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     5 | Driven by caramelized brown sugar, rich coconut milk sweetness, and sweet caramelized alliums. |
-| Tang   |     8 | Driven by freshly squeezed lime juice. |
-| Bitter |     3 | Driven by deep-fried charred Brussels sprout leaves, fresh herbaceous chlorophyll notes, and high-heat surface charring. |
-| Savory |     9 | Driven by rendered smoked bacon & cured pork, saline fermented soy sauce, and savory aged fish sauce. |
-| Umami  |     9 | Driven by fermented first-press fish sauce (nước mắm), brewed soy sauce glutamates, and cured & seared pork proteins. |
-| Heat   |     6 | Driven by fresh diced jalapeño pepper. |
+| Sweet  |     5 | Brown sugar and coconut milk. |
+| Tang   |     5 | Fresh lime juice. |
+| Bitter |     4 | Crisped Brussels sprouts, high-heat charring, and fresh herbs. |
+| Savory |     7 | Fish sauce, soy sauce, and toasted sesame oil. |
+| Umami  |     7 | Fish sauce, soy sauce, and pork rinds. |
+| Heat   |     5 | Fresh jalapeño. |
 
 ## Texture Goals
-- Primary Texture: Shatteringly crisp deep-fried Brussels sprout leaves with tender interiors and crunchy chicharrones
+- Primary Texture: Crisp fried Brussels sprout leaves with tender centers and crunchy toppings.
 
 ## Aroma Cues
-- Aromatic Backbone: Caramelized alliums, bright citrus & aromatics.
+- Aromatic Backbone: Warm chiles, bright citrus and aromatics, toasted sesame.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [5,8,3,9,9,6]`
+- `[sweet, sour, bitter, salty, umami, heat] = [5,5,4,7,7,5]`

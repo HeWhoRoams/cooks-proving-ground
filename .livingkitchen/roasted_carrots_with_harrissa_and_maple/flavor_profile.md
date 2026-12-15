@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     8 | Driven by pure maple syrup glaze, natural carrot sugars, and slow allium caramelization. |
-| Tang   |     4 | Driven by cultured crema & sour cream. |
-| Bitter |     2 | Driven by fresh herbaceous chlorophyll notes and toasted whole spice aromatics. |
-| Savory |     7 | Driven by layered Diamond Crystal kosher salt. |
-| Umami  |     7 | Clean, restrained umami profile allowing fresh textures and aromatics to shine. |
-| Heat   |     6 | Driven by North African chili harissa paste and freshly cracked black pepper piperine. |
+| Sweet  |     8 | Maple syrup and roasted carrots. |
+| Tang   |     1 | Light touch from crème fraîche or yogurt. |
+| Bitter |     1 | Light touch from fresh herbs. |
+| Savory |     4 | Spiced harissa paste, olive oil, and warm ground spices. |
+| Umami  |     0 | Clean, fresh profile with minimal umami depth. |
+| Heat   |     6 | Harissa paste and black pepper. |
 
 ## Texture Goals
-- Primary Texture: Caramelized, glossy roasted carrots over a cool, creamy pillow of crème fraîche
+- Primary Texture: Caramelized roasted carrots over cool, creamy crème fraîche.
 
 ## Aroma Cues
-- Aromatic Backbone: Toasted chiles, bloomed warm spices.
+- Aromatic Backbone: Warm chiles, warm spices, fresh herbs.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [8,4,2,7,7,6]`
+- `[sweet, sour, bitter, salty, umami, heat] = [8,1,1,4,0,6]`

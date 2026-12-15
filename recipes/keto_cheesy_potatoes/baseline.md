@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/keto_cheesy_potatoes/original.md
   - .livingkitchen/keto_cheesy_potatoes/flavor_profile.md

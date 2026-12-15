@@ -13,7 +13,7 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: American Pitmaster & Tailgate Comfort
+- Cuisine Focus: American Barbecue & Smoked Beef
 - Occasion: Cookout centerpiece, game-day feast, or high-protein prep
 - Servings: 6
 

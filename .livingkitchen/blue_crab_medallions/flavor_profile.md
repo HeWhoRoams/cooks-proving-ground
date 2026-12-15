@@ -13,25 +13,25 @@ timestamp: T0
 truth_source: true
 
 ## Overview
-- Cuisine Focus: Coastal American & Test Kitchen Technique
-- Occasion: Dinner Party or High-Protein Main
+- Cuisine Focus: Home Kitchen
+- Occasion: Everyday
 - Servings: 8
 
 ## Flavor Axes (0–10)
 | Axis   | Score | Anchor Ingredient/Technique |
 |--------|-------|-----------------------------|
-| Sweet  |     2 | Subtle note from naturally sweet coastal lump crab. |
-| Tang   |     7 | Driven by bright lemon citrus, pungent mustard seed, and fermented chili vinegar tang. |
-| Bitter |     4 | Driven by phenolic hardwood smoke & toasted spices, toasted whole spice aromatics, and low-and-slow hardwood smoke. |
-| Savory |     8 | Driven by briny coastal blue crab, rich browned & emulsified butter, and layered Diamond Crystal kosher salt. |
-| Umami  |     9 | Driven by fermented Worcestershire sauce, sweet-savory marine crab glutamates, and emulsified egg yolk phospholipids. |
-| Heat   |     6 | Driven by pungent chili hot sauce & chili oil, warm smoked Spanish paprika, and allyl isothiocyanate mustard bite. |
+| Sweet  |     3 | Sweet lump crabmeat. |
+| Tang   |     6 | Fresh lemon, Dijon mustard, and chili-vinegar sauce. |
+| Bitter |     0 | Virtually no bitterness. |
+| Savory |     6 | Sweet-briny crabmeat, mayonnaise, and kosher salt. |
+| Umami  |     6 | Lump crabmeat, Worcestershire sauce, and seared pan fond. |
+| Heat   |     5 | Hot sauce, smoked paprika, and Dijon mustard bite. |
 
 ## Texture Goals
-- Primary Texture: Crackling golden-brown panko crust yielding to jumbo, delicate lumps of sweet crabmeat
+- Primary Texture: Crisp golden-brown crust giving way to delicate lumps of sweet crabmeat.
 
 ## Aroma Cues
-- Aromatic Backbone: Hardwood smoke, bright citrus & aromatics, browned butter & roasted pan fond.
+- Aromatic Backbone: Bright citrus and aromatics, seared pan fond.
 
 ## Vector Summary
-- `[sweet, sour, bitter, salty, umami, heat] = [2,7,4,8,9,6]`
+- `[sweet, sour, bitter, salty, umami, heat] = [3,6,0,6,6,5]`

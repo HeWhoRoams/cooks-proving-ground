@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/sausage_crust_scrambled_egg_pizza/original.md
   - .livingkitchen/sausage_crust_scrambled_egg_pizza/flavor_profile.md

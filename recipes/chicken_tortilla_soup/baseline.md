@@ -2,6 +2,7 @@
 name: baseline
 version: 1
 timestamp: T0
+status: proven
 source_files:
   - recipes/chicken_tortilla_soup/original.md
   - .livingkitchen/chicken_tortilla_soup/flavor_profile.md

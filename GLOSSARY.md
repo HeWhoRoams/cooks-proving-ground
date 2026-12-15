@@ -56,6 +56,14 @@ _Avoid_: Total dish calories, pot nutrition, gross macros
 The transient, client-side persisted state of an active cooking session (checked ingredients, active procedural step, active timers, selected serving count).
 _Avoid_: Session cache, user progress, temporary cookies
 
+**Proving Ground Stage** *(Recipe Status)*:
+The 4-stage empirical lifecycle recorded in a recipe file's YAML frontmatter (`status: idea | prototype | testing | proven`):
+- `idea` — Inspiration backlog or incomplete concept (`TBD` quantities or method).
+- `prototype` — Cookable draft or starting formula ready for its first kitchen trial, not yet physically cooked.
+- `testing` — Cooked at least once and actively iterating based on field notes.
+- `proven` — Cooked, tasted, and vetted as a repeatable baseline.
+_Avoid_: Placeholder, finished, done
+
 **Kitchen Companion**:
 The separate web application module dedicated exclusively to recipe browsing, variant inspection, portion scaling, and kitchen execution, cleanly decoupled from the AI recipe generation pipeline.
 _Avoid_: Recipe generator UI, admin console
